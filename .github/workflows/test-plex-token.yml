@@ -9,13 +9,12 @@ jobs:
     runs-on: ubuntu-latest
 
     steps:
-      - name: Test Plex Luma authentication
+      - name: Test Plex account authentication
         env:
           PLEX_TOKEN: ${{ secrets.PLEX_TOKEN }}
         run: |
           python - <<'PY'
           import os
-          import datetime
           import urllib.request
           import urllib.error
 
@@ -25,13 +24,7 @@ jobs:
               print("ERROR: PLEX_TOKEN secret is empty or unavailable.")
               raise SystemExit(1)
 
-          today = datetime.datetime.now(datetime.timezone.utc).strftime("%Y-%m-%d")
-
-          url = (
-              "https://luma.plex.tv/api/fragment/live-tv/category"
-              "?key=%2Flineups%2Fplex%2Fchannels"
-              "&startDate=" + today
-          )
+          url = "https://plex.tv/users/account.json"
 
           headers = {
               "X-Plex-Token": token,
