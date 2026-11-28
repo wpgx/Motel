@@ -1,0 +1,60 @@
+
+name: Test Plex Token
+
+on:
+  workflow_dispatch:
+
+jobs:
+  test-token:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Test Plex Luma authentication
+        env:
+          PLEX_TOKEN: ${{ secrets.PLEX_TOKEN }}
+        run: |
+          python - <<'PY'
+          import os
+          import datetime
+          import urllib.request
+          import urllib.error
+
+          token = os.environ.get("PLEX_TOKEN", "")
+
+          if not token:
+              print("ERROR: PLEX_TOKEN secret is empty or unavailable.")
+              raise SystemExit(1)
+
+          today = datetime.datetime.now(datetime.timezone.utc).strftime("%Y-%m-%d")
+
+          url = (
+              "https://luma.plex.tv/api/fragment/live-tv/category"
+              "?key=%2Flineups%2Fplex%2Fchannels"
+              "&startDate=" + today
+          )
+
+          headers = {
+              "X-Plex-Token": token,
+              "X-Plex-Client-Identifier": "dcmaster-plex-guide",
+              "X-Plex-Product": "Plex",
+              "X-Plex-Platform": "Web",
+              "Accept": "application/json",
+              "User-Agent": "Mozilla/5.0"
+          }
+
+          request = urllib.request.Request(url, headers=headers)
+
+          try:
+              with urllib.request.urlopen(request, timeout=30) as response:
+                  data = response.read()
+                  print("HTTP STATUS:", response.status)
+                  print("RESPONSE SIZE:", len(data), "bytes")
+                  print("AUTHENTICATION TEST: SUCCESS")
+          except urllib.error.HTTPError as e:
+              print("HTTP STATUS:", e.code)
+              print("RESPONSE:", e.read().decode("utf-8", errors="replace")[:1000])
+              raise SystemExit(1)
+          except Exception as e:
+              print("CONNECTION ERROR:", str(e))
+              raise SystemExit(1)
+          PY
