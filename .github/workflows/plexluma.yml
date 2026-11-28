@@ -23,7 +23,7 @@ jobs:
 
       - name: Build Plex CA playlist + guide from EPG
         env:
-          PLEX_TOKEN: ${{ secrets.PLEX_TOKEN1 }}
+          PLEX_TOKEN: ${{ secrets.PLEX_TOKEN }}
         run: |
           python -u - <<'PY'
           import concurrent.futures
