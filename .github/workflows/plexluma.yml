@@ -3,7 +3,7 @@ name: Luma Plex
 on:
   workflow_dispatch:
   schedule:
-    - cron: "0 */6 * * *"
+    - cron: "0 */12 * * *"
 
 permissions:
   contents: write
@@ -21,7 +21,7 @@ jobs:
         with:
           python-version: "3.x"
 
-      - name: Build Plex Canada guide
+      - name: Build Plex CA playlist + guide from EPG
         env:
           PLEX_TOKEN: ${{ secrets.PLEX_TOKEN }}
         run: |
@@ -30,7 +30,6 @@ jobs:
           import datetime
           import json
           import os
-          import sys
           import time
           import urllib.error
           import urllib.parse
@@ -39,37 +38,21 @@ jobs:
 
           TOKEN = os.environ["PLEX_TOKEN"]
           TODAY = datetime.datetime.now(datetime.timezone.utc).strftime("%Y-%m-%d")
-
           CHANNELS_URL = "https://plex-ca.donxman.workers.dev/epg/lineups/plex/channels"
-
-          HEADERS = {
-              "X-Plex-Token": TOKEN,
-              "Accept": "application/json",
-              "User-Agent": "Mozilla/5.0"
-          }
+          HEADERS = {"X-Plex-Token": TOKEN, "Accept": "application/json", "User-Agent": "Mozilla/5.0"}
 
           def get_json(url, retries=3):
-              last_err = None
               for attempt in range(retries):
                   try:
                       req = urllib.request.Request(url, headers=HEADERS)
-                      with urllib.request.urlopen(req, timeout=60) as response:
-                          return json.loads(response.read().decode("utf-8"))
-                  except urllib.error.HTTPError as e:
-                      last_err = e
-                      print(f"HTTP {e.code} attempt {attempt + 1}/{retries} url={url}", flush=True)
-                      if e.code in (429, 502, 503, 504) and attempt < retries - 1:
-                          time.sleep(10 * (attempt + 1))
-                          continue
-                      raise
+                      with urllib.request.urlopen(req, timeout=60) as r:
+                          return json.loads(r.read().decode("utf-8"))
                   except Exception as e:
-                      last_err = e
-                      print(f"Error {e} attempt {attempt + 1}/{retries}", flush=True)
+                      print(f"Error {e} attempt {attempt+1}", flush=True)
                       if attempt < retries - 1:
                           time.sleep(10 * (attempt + 1))
                           continue
                       raise
-              raise last_err
 
           def xmltv_time(value):
               if value is None or value == "":
@@ -85,8 +68,7 @@ jobs:
                   dt = datetime.datetime.fromisoformat(s)
                   if dt.tzinfo is None:
                       dt = dt.replace(tzinfo=datetime.timezone.utc)
-                  dt = dt.astimezone(datetime.timezone.utc)
-                  return dt.strftime("%Y%m%d%H%M%S +0000")
+                  return dt.astimezone(datetime.timezone.utc).strftime("%Y%m%d%H%M%S +0000")
               except Exception:
                   return ""
 
@@ -95,98 +77,109 @@ jobs:
           channels = channels_data.get("MediaContainer", {}).get("Channel", [])
           print(f"Found {len(channels)} Plex channels.", flush=True)
 
+          # Build M3U from EPG - same IDs as guide, no Buddy
+          m3u_lines = ['#EXTM3U url-tvg="https://motel.deecee.ca/plex-ca.xml"']
+          m3u_count = 0
+          for ch in channels:
+              cid = str(ch.get("id") or "").strip()
+              title = str(ch.get("title") or "").strip()
+              logo = str(ch.get("thumb") or "").strip()
+              media = ch.get("Media") or []
+              part_key = ""
+              if media and media[0].get("Part"):
+                  part_key = str(media[0]["Part"][0].get("key") or "").strip()
+              if not cid or not title or not part_key:
+                  continue
+              # Stream via EPG host + token - same host that serves the guide, not bot-blocked
+              stream = f"https://epg.provider.plex.tv{part_key}?X-Plex-Token={TOKEN}"
+              # Escape quotes in title
+              safe_title = title.replace('"', '')
+              m3u_lines.append(f'#EXTINF:-1 tvg-id="{cid}" tvg-name="{safe_title}" tvg-logo="{logo}" group-title="Plex",{title}')
+              m3u_lines.append(stream)
+              m3u_count += 1
+
+          open("plex-ca.m3u", "w", encoding="utf-8").write("\n".join(m3u_lines) + "\n")
+          print(f"M3U channels: {m3u_count}", flush=True)
+
           def get_grid(channel):
-              title = str(channel.get("title") or "").strip()
               grid_key = str(channel.get("gridKey") or "").strip()
               if not grid_key:
                   return channel, []
-              url = (
-                  "https://plex-ca.donxman.workers.dev/epg/grid"
-                  f"?channelGridKey={urllib.parse.quote(grid_key, safe='')}"
-                  f"&date={TODAY}"
-              )
+              url = ("https://plex-ca.donxman.workers.dev/epg/grid"
+                     f"?channelGridKey={urllib.parse.quote(grid_key, safe='')}&date={TODAY}")
               try:
                   data = get_json(url, retries=2)
-                  items = data.get("MediaContainer", {}).get("Metadata", [])
-                  return channel, items
+                  return channel, data.get("MediaContainer", {}).get("Metadata", [])
               except Exception as e:
-                  print(f"ERROR getting grid for {title}: {e}", flush=True)
+                  print(f"ERROR grid for {channel.get('title')}: {e}", flush=True)
                   return channel, []
 
           print("Getting Plex grid...", flush=True)
           results = []
-          with concurrent.futures.ThreadPoolExecutor(max_workers=5) as executor:
-              futures = [executor.submit(get_grid, ch) for ch in channels]
-              for index, future in enumerate(concurrent.futures.as_completed(futures), 1):
-                  channel, items = future.result()
-                  results.append((channel, items))
-                  if index % 50 == 0 or index == len(channels):
-                      print(f"Processed {index}/{len(channels)} channels", flush=True)
+          with concurrent.futures.ThreadPoolExecutor(max_workers=5) as ex:
+              futs = [ex.submit(get_grid, ch) for ch in channels]
+              for i, f in enumerate(concurrent.futures.as_completed(futs), 1):
+                  results.append(f.result())
+                  if i % 50 == 0 or i == len(channels):
+                      print(f"Processed {i}/{len(channels)} channels", flush=True)
 
           print("Building XMLTV...", flush=True)
           tv = ET.Element("tv", {"generator-info-name": "Plex EPG", "source-info-name": "Plex Canada"})
-          total_channels = 0
-          total_programmes = 0
-
+          total_ch = 0
+          total_prog = 0
           for channel, items in results:
-              channel_id = str(channel.get("id") or "").strip()
+              cid = str(channel.get("id") or "").strip()
               title = str(channel.get("title") or "").strip()
               logo = str(channel.get("thumb") or "").strip()
-              if not channel_id or not title:
+              if not cid or not title:
                   continue
-              channel_element = ET.SubElement(tv, "channel", {"id": channel_id})
-              display_name = ET.SubElement(channel_element, "display-name")
-              display_name.text = title
+              ce = ET.SubElement(tv, "channel", {"id": cid})
+              dn = ET.SubElement(ce, "display-name")
+              dn.text = title
               if logo:
-                  ET.SubElement(channel_element, "icon", {"src": logo})
-              total_channels += 1
+                  ET.SubElement(ce, "icon", {"src": logo})
+              total_ch += 1
               for item in items:
-                  # Times are inside Media[0], not on the item itself
-                  media_list = item.get("Media") or []
-                  media = media_list[0] if media_list else {}
-                  begins = media.get("beginsAt") or item.get("beginsAt")
-                  ends = media.get("endsAt") or item.get("endsAt")
-                  start = xmltv_time(begins)
-                  stop = xmltv_time(ends)
+                  ml = item.get("Media") or []
+                  m = ml[0] if ml else {}
+                  start = xmltv_time(m.get("beginsAt") or item.get("beginsAt"))
+                  stop = xmltv_time(m.get("endsAt") or item.get("endsAt"))
                   if not start or not stop:
                       continue
-                  programme = ET.SubElement(tv, "programme", {"channel": channel_id, "start": start, "stop": stop})
-                  program_title = item.get("title") or item.get("grandparentTitle") or ""
-                  title_element = ET.SubElement(programme, "title", {"lang": "en"})
-                  title_element.text = str(program_title)
-                  subtitle = item.get("grandparentTitle") or ""
-                  if subtitle and str(subtitle) != str(program_title):
-                      se = ET.SubElement(programme, "sub-title", {"lang": "en"})
-                      se.text = str(subtitle)
-                  summary = item.get("summary") or ""
-                  if summary:
-                      de = ET.SubElement(programme, "desc", {"lang": "en"})
-                      de.text = str(summary)
-                  total_programmes += 1
+                  prog = ET.SubElement(tv, "programme", {"channel": cid, "start": start, "stop": stop})
+                  pt = item.get("title") or item.get("grandparentTitle") or ""
+                  te = ET.SubElement(prog, "title", {"lang": "en"})
+                  te.text = str(pt)
+                  sub = item.get("grandparentTitle") or ""
+                  if sub and str(sub) != str(pt):
+                      se = ET.SubElement(prog, "sub-title", {"lang": "en"})
+                      se.text = str(sub)
+                  summ = item.get("summary") or ""
+                  if summ:
+                      de = ET.SubElement(prog, "desc", {"lang": "en"})
+                      de.text = str(summ)
+                  total_prog += 1
 
-          output_file = "plex-ca.xml"
           tree = ET.ElementTree(tv)
           try:
               ET.indent(tree, space="  ")
           except AttributeError:
               pass
-          tree.write(output_file, encoding="UTF-8", xml_declaration=True)
+          tree.write("plex-ca.xml", encoding="UTF-8", xml_declaration=True)
           print("", flush=True)
-          print(f"Channels: {total_channels}", flush=True)
-          print(f"Programmes: {total_programmes}", flush=True)
-          print(f"Output: {output_file}", flush=True)
+          print(f"Channels: {total_ch}", flush=True)
+          print(f"Programmes: {total_prog}", flush=True)
+          print(f"Output: plex-ca.xml + plex-ca.m3u", flush=True)
           PY
 
-      - name: Commit updated guide
+      - name: Commit updated playlist + guide
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-
-          git add plex-ca.xml
-
+          git add plex-ca.m3u plex-ca.xml
           if git diff --cached --quiet; then
-            echo "No changes to Plex guide."
+            echo "No changes."
           else
-            git commit -m "Update Plex Luma guide"
+            git commit -m "Update Plex CA from EPG - no Buddy"
             git push
           fi
