@@ -21,7 +21,7 @@ jobs:
         with:
           python-version: "3.x"
 
-      - name: Build Plex Canada guide + playlist
+      - name: Build Plex Canada guide
         env:
           PLEX_TOKEN: ${{ secrets.PLEX_TOKEN }}
         run: |
@@ -56,36 +56,38 @@ jobs:
               "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0 Safari/537.36"
           }
 
-          def get_json(url, retries=2):
+          def get_json(url, retries=5):
               last_err = None
               for attempt in range(retries):
                   try:
                       req = urllib.request.Request(url, headers=HEADERS)
-                      with urllib.request.urlopen(req, timeout=30) as response:
+                      with urllib.request.urlopen(req, timeout=60) as response:
                           return json.loads(response.read().decode("utf-8"))
                   except urllib.error.HTTPError as e:
                       last_err = e
+                      try:
+                          body = e.read().decode("utf-8", errors="ignore")[:500]
+                      except Exception:
+                          body = ""
+                      print(f"HTTP {e.code} on {url} attempt {attempt + 1}/{retries} body: {body}", flush=True)
+                      print(f"Response headers: {dict(e.headers)}", flush=True)
                       if e.code in (429, 502, 503, 504) and attempt < retries - 1:
-                          wait = 5 * (attempt + 1)
-                          print(f"HTTP {e.code} retry {attempt+1}/{retries} in {wait}s", flush=True)
+                          wait = 10 * (attempt + 1)
+                          print(f"Retrying in {wait}s...", flush=True)
                           time.sleep(wait)
                           continue
                       raise
                   except Exception as e:
                       last_err = e
+                      print(f"Error {e} attempt {attempt + 1}/{retries}", flush=True)
                       if attempt < retries - 1:
-                          print(f"Error {e} retry {attempt+1}/{retries}", flush=True)
-                          time.sleep(5)
+                          time.sleep(10 * (attempt + 1))
                           continue
                       raise
               raise last_err
 
           print("Getting Plex channel list...", flush=True)
-          try:
-              channels = get_json(CATEGORY_URL, retries=2)
-          except Exception as e:
-              print(f"Luma busy ({e}) - keeping existing plex-ca files, exiting fast.", flush=True)
-              sys.exit(0)
+          channels = get_json(CATEGORY_URL, retries=5)
 
           if not isinstance(channels, list):
               print("Plex did not return a channel list - keeping existing files.", flush=True)
@@ -109,35 +111,15 @@ jobs:
                   return match.group(1)
               return ""
 
-          def get_stream_url(channel, channel_id):
-              data = channel.get("data") or {}
-              for field in ("key", "url", "streamUrl", "mediaUrl"):
-                  v = str(data.get(field) or channel.get(field) or "").strip()
-                  if v.startswith("http") and "plex.tv" in v:
-                      if "X-Plex-Token" not in v:
-                          sep = "&" if "?" in v else "?"
-                          v = f"{v}{sep}X-Plex-Token={TOKEN}"
-                      return v
-              return f"https://epg.provider.plex.tv/library/parts/{urllib.parse.quote(channel_id, safe='')}/?X-Plex-Token={TOKEN}"
-
-          def get_category(channel):
-              data = channel.get("data") or {}
-              for field in ("category", "genre", "genres"):
-                  v = channel.get(field) or data.get(field)
-                  if isinstance(v, list) and v:
-                      return str(v[0])
-                  if isinstance(v, str) and v.strip():
-                      return v.strip()
-              return "Other"
-
           def get_airings(channel):
               title = str(channel.get("title") or "").strip()
               key = get_channel_key(channel)
               if not key:
+                  print(f"No channel key: {title}", flush=True)
                   return channel, []
               url = "https://luma.plex.tv/api/fragment/live-tv/airings/" + urllib.parse.quote(key, safe="")
               try:
-                  data = get_json(url, retries=2)
+                  data = get_json(url, retries=3)
                   if isinstance(data, list):
                       return channel, data
                   if isinstance(data, dict):
@@ -146,6 +128,7 @@ jobs:
                               return channel, data[field]
                   return channel, []
               except Exception as e:
+                  print(f"ERROR getting airings for {title}: {e}", flush=True)
                   return channel, []
 
           print("Getting Plex airings...", flush=True)
@@ -158,30 +141,23 @@ jobs:
                   if index % 50 == 0 or index == len(channels):
                       print(f"Processed {index}/{len(channels)} channels", flush=True)
 
-          print("Building XMLTV + M3U...", flush=True)
-          results_sorted = sorted(results, key=lambda x: str(x[0].get("title") or "").lower())
-
+          print("Building XMLTV...", flush=True)
           tv = ET.Element("tv", {"generator-info-name": "Plex Luma", "source-info-name": "Plex Canada"})
-          m3u_lines = ['#EXTM3U url-tvg="https://motel.deecee.ca/plex-ca.xml"']
-
           total_channels = 0
           total_programmes = 0
-          chno = 6500
 
-          for channel, airings in results_sorted:
+          for channel, airings in results:
               channel_id = str(channel.get("id") or "").strip()
               title = str(channel.get("title") or "").strip()
               logo = str(channel.get("thumb") or "").strip()
               if not channel_id or not title:
                   continue
-
               channel_element = ET.SubElement(tv, "channel", {"id": channel_id})
               display_name = ET.SubElement(channel_element, "display-name")
               display_name.text = title
               if logo:
                   ET.SubElement(channel_element, "icon", {"src": logo})
               total_channels += 1
-
               for airing in airings:
                   data = airing.get("data") or {}
                   preview = airing.get("previewData") or {}
@@ -207,39 +183,29 @@ jobs:
                       ep.text = str(guid)
                   total_programmes += 1
 
-              category = get_category(channel)
-              safe_title = title.replace('"', '')
-              safe_logo = logo.replace('"', '')
-              safe_cat = str(category).replace('"', '')
-              stream = get_stream_url(channel, channel_id)
-              m3u_lines.append(f'#EXTINF:-1 channel-id="{channel_id}" tvg-id="{channel_id}" tvg-chno="{chno}" tvg-name="{safe_title}" tvg-logo="{safe_logo}" group-title="{safe_cat}",{title}')
-              m3u_lines.append(stream)
-              chno += 1
-
+          output_file = "plexluma.xml"
           tree = ET.ElementTree(tv)
           try:
               ET.indent(tree, space="  ")
           except AttributeError:
               pass
-          tree.write("plex-ca.xml", encoding="UTF-8", xml_declaration=True)
-          tree.write("plexluma.xml", encoding="UTF-8", xml_declaration=True)
-          open("plex-ca.m3u", "w", encoding="utf-8").write("\n".join(m3u_lines) + "\n")
-
+          tree.write(output_file, encoding="UTF-8", xml_declaration=True)
+          print("", flush=True)
           print(f"Channels: {total_channels}", flush=True)
           print(f"Programmes: {total_programmes}", flush=True)
-          print(f"Output: plex-ca.m3u, plex-ca.xml, plexluma.xml", flush=True)
+          print(f"Output: {output_file}", flush=True)
           PY
 
-      - name: Commit updated guide + playlist
+      - name: Commit updated guide
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
 
-          git add plex-ca.m3u plex-ca.xml plexluma.xml
+          git add plexluma.xml
 
           if git diff --cached --quiet; then
             echo "No changes to Plex guide."
           else
-            git commit -m "Update Plex Luma guide + playlist from Luma"
+            git commit -m "Update Plex Luma guide"
             git push
           fi
