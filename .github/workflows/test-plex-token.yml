@@ -1,38 +1,58 @@
 
-name: Test Plex Token
+name: Test Plex Luma API
 
 on:
   workflow_dispatch:
 
 jobs:
-  test-token:
+  test-luma:
     runs-on: ubuntu-latest
 
     steps:
-      - name: Test Plex account authentication
+      - name: Test Plex Luma endpoint
         env:
           PLEX_TOKEN: ${{ secrets.PLEX_TOKEN }}
         run: |
           python - <<'PY'
           import os
+          import json
+          import datetime
           import urllib.request
           import urllib.error
 
           token = os.environ.get("PLEX_TOKEN", "")
 
           if not token:
-              print("ERROR: PLEX_TOKEN secret is empty or unavailable.")
+              print("ERROR: PLEX_TOKEN secret is empty.")
               raise SystemExit(1)
 
-          url = "https://plex.tv/users/account.json"
+          today = datetime.datetime.now(
+              datetime.timezone.utc
+          ).strftime("%Y-%m-%d")
+
+          url = (
+              "https://luma.plex.tv/api/fragment/live-tv/category"
+              "?key=%2Flineups%2Fplex%2Fchannels"
+              "&startDate=" + today
+          )
 
           headers = {
               "X-Plex-Token": token,
               "X-Plex-Client-Identifier": "dcmaster-plex-guide",
               "X-Plex-Product": "Plex",
               "X-Plex-Platform": "Web",
+              "X-Plex-Platform-Version": "1.0",
+              "X-Plex-Device": "Windows",
+              "X-Plex-Device-Name": "Web Browser",
+              "X-Plex-Version": "4.0",
               "Accept": "application/json",
-              "User-Agent": "Mozilla/5.0"
+              "Origin": "https://app.plex.tv",
+              "Referer": "https://app.plex.tv/",
+              "User-Agent": (
+                  "Mozilla/5.0 (Windows NT 10.0; Win64; x64) "
+                  "AppleWebKit/537.36 (KHTML, like Gecko) "
+                  "Chrome/120.0 Safari/537.36"
+              )
           }
 
           request = urllib.request.Request(url, headers=headers)
@@ -42,11 +62,27 @@ jobs:
                   data = response.read()
                   print("HTTP STATUS:", response.status)
                   print("RESPONSE SIZE:", len(data), "bytes")
-                  print("AUTHENTICATION TEST: SUCCESS")
+
+                  try:
+                      result = json.loads(data.decode("utf-8"))
+                      if isinstance(result, list):
+                          print("CHANNELS FOUND:", len(result))
+                      elif isinstance(result, dict):
+                          print("RESPONSE KEYS:", list(result.keys()))
+                  except Exception:
+                      print("Response was not valid JSON.")
+
           except urllib.error.HTTPError as e:
               print("HTTP STATUS:", e.code)
-              print("RESPONSE:", e.read().decode("utf-8", errors="replace")[:1000])
+              print("RESPONSE HEADERS:")
+              for key, value in e.headers.items():
+                  print(f"{key}: {value}")
+
+              body = e.read().decode("utf-8", errors="replace")
+              print("RESPONSE BODY:", body[:2000])
+
               raise SystemExit(1)
+
           except Exception as e:
               print("CONNECTION ERROR:", str(e))
               raise SystemExit(1)
