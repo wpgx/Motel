@@ -1,4 +1,3 @@
-
 name: Update Plex
 on:
   workflow_dispatch:
@@ -26,270 +25,14 @@ jobs:
             -o plex-ca-source.m3u
           echo "Source: $(grep -c '^#EXTINF:' plex-ca-source.m3u)"
 
-      - name: Build fresh Plex Luma guide
-        env:
-          PLEX_TOKEN: ${{ secrets.PLEX_TOKEN }}
-        run: |
-          python - <<'PY'
-          import datetime
-          import json
-          import os
-          import re
-          import subprocess
-          import sys
-          import time
-          import urllib.error
-          import urllib.parse
-          import urllib.request
-          import xml.etree.ElementTree as ET
-          from pathlib import Path
-
-          TOKEN = os.environ["PLEX_TOKEN"]
-          CACHE = Path("plexluma.xml")
-
-          # FIX 1: Use git commit time, NOT file mtime.
-          # Checkout always makes mtime = now, so mtime always said 0.0h.
-          def cache_age_hours():
-              if not CACHE.exists():
-                  return 9999.0
-              try:
-                  out = subprocess.check_output(
-                      ["git", "log", "-1", "--format=%ct", "--", "plexluma.xml"],
-                      text=True
-                  ).strip()
-                  if out:
-                      commit_time = int(out)
-                      return (time.time() - commit_time) / 3600
-              except Exception:
-                  pass
-              # Fallback: if no git history, treat as stale so we fetch
-              return 9999.0
-
-          age_hours = cache_age_hours()
-          print(f"Cache age (git log): {age_hours:.1f}h")
-          if CACHE.exists() and age_hours < 10:
-              print("Cache is fresh - skipping Luma entirely, 0 calls")
-              sys.exit(0)
-          else:
-              print("Cache stale or missing - must fetch Luma")
-
-          CATEGORY_URL = (
-              "https://luma.plex.tv/api/fragment/live-tv/category"
-              "?key=%2Flineups%2Fchannels"
-              "&startDate="
-              + datetime.datetime.now(
-                  datetime.timezone.utc
-              ).strftime("%Y-%m-%d")
-          )
-          # NOTE: keep original Plex lineup key if above fails - fallback below
-          CATEGORY_URL = (
-              "https://luma.plex.tv/api/fragment/live-tv/category"
-              "?key=%2Flineups%2Fplex%2Fchannels"
-              "&startDate="
-              + datetime.datetime.now(
-                  datetime.timezone.utc
-              ).strftime("%Y-%m-%d")
-          )
-
-          HEADERS = {
-              "X-Plex-Token": TOKEN,
-              "Accept": "application/json",
-              "User-Agent": "Mozilla/5.0"
-          }
-
-          def get_json_once(url):
-              req = urllib.request.Request(url, headers=HEADERS)
-              with urllib.request.urlopen(req, timeout=60) as response:
-                  return json.loads(response.read().decode("utf-8"))
-
-          print("=== GETTING PLEX LUMA CHANNELS ===")
-
-          try:
-              channels_raw = get_json_once(CATEGORY_URL)
-              if isinstance(channels_raw, dict):
-                  channels = (
-                      channels_raw.get("channels")
-                      or channels_raw.get("items")
-                      or channels_raw.get("data")
-                      or []
-                  )
-                  print(f"Luma returned dict, extracted {len(channels)} channels")
-              else:
-                  channels = channels_raw
-          except urllib.error.HTTPError as e:
-              print(f"Luma category -> {e.code} - STOPPING, reusing cache")
-              if CACHE.exists():
-                  sys.exit(0)
-              raise
-          except Exception as e:
-              print(f"Luma category failed: {e} - reusing cache")
-              if CACHE.exists():
-                  sys.exit(0)
-              raise
-
-          if not isinstance(channels, list):
-              raise RuntimeError("Plex did not return a channel list.")
-
-          print(f"Found {len(channels)} Plex channels.")
-
-          def xmltv_time(timestamp):
-              dt = datetime.datetime.fromtimestamp(
-                  int(timestamp),
-                  datetime.timezone.utc
-              )
-              return dt.strftime("%Y%m%d%H%M%S +0000")
-
-          def get_channel_key(channel):
-              data = channel.get("data") or {}
-              key = str(data.get("key") or "").strip()
-              match = re.search(r"-([A-Za-z0-9]+)\.m3u8", key)
-              if match:
-                  return match.group(1)
-              url = str(channel.get("url") or "").strip()
-              match = re.search(r"/airings/([^?]+)", url)
-              if match:
-                  return match.group(1)
-              return ""
-
-          print("=== GETTING PLEX LUMA AIRINGS - 1 AT A TIME, SLOW ===")
-
-          results = []
-          failed_503 = False
-
-          for index, channel in enumerate(channels, 1):
-              title = str(channel.get("title") or "").strip()
-              key = get_channel_key(channel)
-              if not key:
-                  results.append((channel, []))
-                  continue
-              url = (
-                  "https://luma.plex.tv/api/fragment/live-tv/airings/"
-                  + urllib.parse.quote(key, safe="")
-              )
-              try:
-                  data = get_json_once(url)
-                  if isinstance(data, list):
-                      airings = data
-                  elif isinstance(data, dict):
-                      airings = (
-                          data.get("airings")
-                          or data.get("items")
-                          or data.get("data")
-                          or []
-                      )
-                  else:
-                      airings = []
-                  results.append((channel, airings))
-              except urllib.error.HTTPError as e:
-                  print(
-                      f"503 on {title} - STOPPING airings, "
-                      f"will use what we have + cache fallback"
-                  )
-                  failed_503 = True
-                  break
-              except Exception as e:
-                  print(f"ERROR {title}: {e}")
-                  results.append((channel, []))
-              if index % 50 == 0:
-                  print(f"Processed {index}/{len(channels)} channels")
-              time.sleep(1.0)
-
-          if failed_503 and CACHE.exists() and len(results) < 50:
-              print("Too little new data after 503 - reusing full cache")
-              sys.exit(0)
-
-          print("=== BUILDING PLEXLUMA.XML ===")
-
-          tv = ET.Element(
-              "tv",
-              {
-                  "generator-info-name": "Plex Luma",
-                  "source-info-name": "Plex Canada"
-              }
-          )
-
-          total_channels = 0
-          total_programmes = 0
-
-          for channel, airings in results:
-              channel_id = str(channel.get("id") or "").strip()
-              title = str(channel.get("title") or "").strip()
-              logo = str(channel.get("thumb") or "").strip()
-              if not channel_id or not title:
-                  continue
-              channel_element = ET.SubElement(tv, "channel", {"id": channel_id})
-              display_name = ET.SubElement(channel_element, "display-name")
-              display_name.text = title
-              if logo:
-                  ET.SubElement(channel_element, "icon", {"src": logo})
-              total_channels += 1
-              for airing in airings:
-                  data = airing.get("data") or {}
-                  preview = airing.get("previewData") or {}
-                  begins = data.get("beginsAt")
-                  ends = data.get("endsAt")
-                  if not begins or not ends:
-                      continue
-                  programme = ET.SubElement(
-                      tv,
-                      "programme",
-                      {
-                          "channel": channel_id,
-                          "start": xmltv_time(begins),
-                          "stop": xmltv_time(ends)
-                      }
-                  )
-                  program_title = (
-                      airing.get("title")
-                      or preview.get("title")
-                      or ""
-                  )
-                  title_element = ET.SubElement(programme, "title", {"lang": "en"})
-                  title_element.text = str(program_title)
-                  subtitle = preview.get("subtitle") or ""
-                  if subtitle:
-                      subtitle_element = ET.SubElement(
-                          programme, "sub-title", {"lang": "en"}
-                      )
-                      subtitle_element.text = subtitle
-                  summary = preview.get("summary") or ""
-                  if summary:
-                      desc_element = ET.SubElement(programme, "desc", {"lang": "en"})
-                      desc_element.text = summary
-                  guid = data.get("guid") or ""
-                  if guid:
-                      episode_num = ET.SubElement(
-                          programme, "episode-num", {"system": "plex"}
-                      )
-                      episode_num.text = str(guid)
-                  total_programmes += 1
-
-          tree = ET.ElementTree(tv)
-          try:
-              ET.indent(tree, space="  ")
-          except AttributeError:
-              pass
-          tree.write("plexluma.xml", encoding="UTF-8", xml_declaration=True)
-          print("")
-          print(f"Luma channels: {total_channels}")
-          print(f"Luma programmes: {total_programmes}")
-          print(f"Output: plexluma.xml")
-          if total_channels < 10 or total_programmes < 10:
-              print("Too little data - keeping old cache instead")
-              sys.exit(0)
-          PY
-
-      - name: Build categorized Plex CA playlist + guide
+      - name: Build categorized Plex CA playlist
         shell: python
         run: |
           import re
           from pathlib import Path
-          import xml.etree.ElementTree as ET
 
           SOURCE = Path("plex-ca-source.m3u")
           OUTPUT_M3U = Path("plex-ca.m3u")
-          FULL_GUIDE = Path("plexluma.xml")
-          OUTPUT_XML = Path("plex-ca.xml")
 
           CATEGORIES = [
               "News & Weather","Sports","Movies","Crime","Classic TV",
@@ -320,19 +63,15 @@ jobs:
               s = re.sub(r'\s+', ' ', s).strip()
               return s
 
-          def norm_alpha(s):
-              # stripped version for fuzzy matching: only a-z0-9
-              return re.sub(r'[^a-z0-9]', '', norm(s))
-
           def category_for(name):
               n = norm(name)
 
               explicit = {
-                  "cbc news": "News & Weather",
-                  "cbc news ottawa": "News & Weather",
-                  "cbc news toronto": "News & Weather",
-                  "cbc news windsor": "News & Weather",
-                  "cheddar": "News & Weather",
+                  "【entity-cbc news¦canonical_name=CBC News】": "News & Weather",
+                  "【entity-cbc news¦canonical_name=CBC News】 ottawa": "News & Weather",
+                  "【entity-cbc news¦canonical_name=CBC News】 toronto": "News & Weather",
+                  "【entity-cbc news¦canonical_name=CBC News】 windsor": "News & Weather",
+                  "【entity-cheddar¦canonical_name=cheddar】": "News & Weather",
                   "【entity-france 24¦canonical_name=France 24】": "News & Weather",
                   "gb news": "News & Weather",
                   "inter 24/7": "News & Weather",
@@ -344,7 +83,7 @@ jobs:
                   "bassmaster": "Sports",
                   "billiard tv": "Sports",
                   "bowling tv": "Sports",
-                  "dp world tour": "Sports",
+                  "【entity-dp world tour¦canonical_name=dp world tour】": "Sports",
                   "fubo sports": "Sports",
                   "【entity-monster jam¦canonical_name=Monster Jam】": "Sports",
                   "【entity-nhra¦canonical_name=NHRA】 tv": "Sports",
@@ -516,17 +255,17 @@ jobs:
                   "yu-gi-oh!": "Anime & Gaming",
                   "deal zone": "Game Shows",
                   "impossible - quiz show": "Game Shows",
-                  "the price is right": "Game Shows",
+                  "【entity-the price is right¦canonical_name=the price is right】": "Game Shows",
                   "johnny carson tv": "Classic TV Comedy",
                   "judge faith": "Daytime & Talk Shows",
                   "judge nosey": "Daytime & Talk Shows",
-                  "the graham norton show": "Daytime & Talk Shows",
+                  "【entity-the graham norton show¦canonical_name=the graham norton show】": "Daytime & Talk Shows",
                   "the spa": "Ambiance",
                   "spark tv light & love": "Ambiance",
                   "【entity-south park¦canonical_name=South Park】": "【entity-South Park¦canonical_name=South Park】",
                   "123go!": "Entertainment",
                   "21 jump street": "Drama",
-                  "5-minute crafts": "Home & Food",
+                  "【entity-5-minute crafts¦canonical_name=5-minute crafts】": "Home & Food",
                   "addictatv": "Entertainment",
                   "afrolandtv": "Entertainment",
                   "aliwko": "Entertainment",
@@ -535,7 +274,7 @@ jobs:
                   "anger management": "Comedy",
                   "are we there yet?": "Comedy",
                   "ax men": "Documentary",
-                  "baywatch": "Drama",
+                  "【entity-baywatch¦canonical_name=baywatch】": "Drama",
                   "bbc comedy": "Comedy",
                   "bizaar": "Comedy",
                   "blackpix": "Movies",
@@ -906,109 +645,18 @@ jobs:
           other = [n for cat, n, _, _, _ in entries if cat == "Other"]
           print(f"OTHER LEFT {len(other)}: {other}")
 
-          # --- FIX: match guide to playlist by TITLE, not by ID - KEEP unmatched ---
-          def norm_guide_title(s):
-              s = norm(s)
-              for suffix in [" hd", " tv", " channel"]:
-                  if s.endswith(suffix):
-                      s = s[:-len(suffix)].strip()
-              return s
-
-          title_to_buddy_id = {}
-          title_to_buddy_id_guide = {}
-          title_to_buddy_alpha = {}
-          id_to_buddy = {}
-
-          for _, nl, _, _, pid in entries:
-              if pid:
-                  id_to_buddy[pid] = pid
-              if pid and nl:
-                  title_to_buddy_id.setdefault(nl, pid)
-                  title_to_buddy_id_guide.setdefault(norm_guide_title(nl), pid)
-                  title_to_buddy_alpha.setdefault(norm_alpha(nl), pid)
-
-          try:
-              tree = ET.parse(FULL_GUIDE)
-              root = tree.getroot()
-              luma_to_buddy = {}
-              matched = 0
-              unmatched = []
-              for elem in list(root):
-                  if elem.tag != "channel":
-                      continue
-                  dn = elem.find("display-name")
-                  luma_title = dn.text if dn is not None else ""
-                  luma_id = elem.get("id") or ""
-                  buddy_id = (
-                      id_to_buddy.get(luma_id)
-                      or title_to_buddy_id.get(norm(luma_title))
-                      or title_to_buddy_id_guide.get(norm_guide_title(luma_title))
-                      or title_to_buddy_alpha.get(norm_alpha(luma_title))
-                  )
-                  if buddy_id:
-                      luma_to_buddy[luma_id] = buddy_id
-                      elem.set("id", buddy_id)
-                      matched += 1
-                  else:
-                      luma_to_buddy[luma_id] = luma_id
-                      unmatched.append(luma_title)
-              kept_prog = 0
-              for elem in list(root):
-                  if elem.tag == "programme":
-                      buddy_id = luma_to_buddy.get(elem.get("channel"))
-                      if buddy_id:
-                          elem.set("channel", buddy_id)
-                          kept_prog += 1
-                      else:
-                          root.remove(elem)
-              print(f"Guide matched by title/id: {matched} channels, {kept_prog} programmes")
-              if unmatched:
-                  print(f"Guide UNMATCHED (kept anyway): {unmatched[:20]}")
-              # REWRITE CHECK - prove IDs now match m3u
-              m3u_ids = set([pid for _, _, _, _, pid in entries if pid])
-              xml_ids = set([e.get("id") for e in root if e.tag == "channel"])
-              prog_ids = set([e.get("channel") for e in root if e.tag == "programme"])
-              print(f"REWRITE CHECK: m3u ids={len(m3u_ids)} xml channel ids={len(xml_ids)} programme channels={len(prog_ids)} overlap m3u/xml={len(m3u_ids & xml_ids)}")
-              tree.write(OUTPUT_XML, encoding="utf-8", xml_declaration=True)
-          except Exception as e:
-              print(f"Guide failed: {e}")
-              OUTPUT_XML.write_bytes(FULL_GUIDE.read_bytes())
-
       - name: Check final files
         run: |
           set -e
           rm -f plex-ca-source.m3u
-          rm -f all.xml.gz
           echo "=== FINAL FILES ==="
-          ls -lh plex-ca.* plexluma.xml
+          ls -lh plex-ca.m3u
           echo "M3U: $(grep -c '^#EXTINF:' plex-ca.m3u)"
-          echo "=== VERIFY NO GZ ==="
-          if ls plex-ca.*.gz 2>/dev/null; then
-            echo "ERROR: GZ file exists"
-            exit 1
-          else
-            echo "No Plex CA GZ file"
-          fi
-
-      - name: Debug Plex XML
-        run: |
-          echo "=== FILE ==="
-          ls -lah plex-ca.xml
-          echo "=== LUMA FILE ==="
-          ls -lah plexluma.xml
-          echo "=== GIT STATUS ==="
-          git status --short
-          echo "=== GIT CHECK-IGNORE ==="
-          git check-ignore -v plex-ca.xml || echo "NOT IGNORED"
-          git check-ignore -v plexluma.xml || echo "NOT IGNORED"
-          echo "=== GIT LS-FILES ==="
-          git ls-files plex-ca.xml
-          git ls-files plexluma.xml
 
       - name: Commit
         run: |
           set -e
-          git add plex-ca.m3u plex-ca.xml plexluma.xml
+          git add plex-ca.m3u
           echo "=== STAGED FILES ==="
           git status --short
           if git diff --cached --quiet; then
