@@ -84,15 +84,10 @@ jobs:
               cid = str(ch.get("id") or "").strip()
               title = str(ch.get("title") or "").strip()
               logo = str(ch.get("thumb") or "").strip()
-              media = ch.get("Media") or []
-              part_key = ""
-              if media and media[0].get("Part"):
-                  part_key = str(media[0]["Part"][0].get("key") or "").strip()
-              if not cid or not title or not part_key:
+              if not cid or not title:
                   continue
-              # Stream via EPG host + token - same host that serves the guide, not bot-blocked
-              stream = f"https://epg.provider.plex.tv{part_key}?X-Plex-Token={TOKEN}"
-              # Escape quotes in title
+              # Buddy format: /library/parts/<channel-id>/?X-Plex-Token= - NO .m3u8, trailing slash
+              stream = f"https://epg.provider.plex.tv/library/parts/{cid}/?X-Plex-Token={TOKEN}"
               safe_title = title.replace('"', '')
               m3u_lines.append(f'#EXTINF:-1 tvg-id="{cid}" tvg-name="{safe_title}" tvg-logo="{logo}" group-title="Plex",{title}')
               m3u_lines.append(stream)
