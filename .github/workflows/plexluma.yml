@@ -31,12 +31,11 @@ jobs:
           import json
           import os
           import time
-          import urllib.error
           import urllib.parse
           import urllib.request
           import xml.etree.ElementTree as ET
 
-          TOKEN = os.environ["PLEX_TOKEN1"]
+          TOKEN = os.environ["PLEX_TOKEN"]
           TODAY = datetime.datetime.now(datetime.timezone.utc).strftime("%Y-%m-%d")
           CHANNELS_URL = "https://plex-ca.donxman.workers.dev/epg/lineups/plex/channels"
           HEADERS = {"X-Plex-Token": TOKEN, "Accept": "application/json", "User-Agent": "Mozilla/5.0"}
@@ -77,7 +76,6 @@ jobs:
           channels = channels_data.get("MediaContainer", {}).get("Channel", [])
           print(f"Found {len(channels)} Plex channels.", flush=True)
 
-          # Build M3U from EPG - same IDs as guide, no Buddy
           m3u_lines = ['#EXTM3U url-tvg="https://motel.deecee.ca/plex-ca.xml"']
           m3u_count = 0
           for ch in channels:
@@ -86,7 +84,6 @@ jobs:
               logo = str(ch.get("thumb") or "").strip()
               if not cid or not title:
                   continue
-              # Buddy format: /library/parts/<channel-id>/?X-Plex-Token= - NO .m3u8, trailing slash
               stream = f"https://epg.provider.plex.tv/library/parts/{cid}/?X-Plex-Token={TOKEN}"
               safe_title = title.replace('"', '')
               m3u_lines.append(f'#EXTINF:-1 tvg-id="{cid}" tvg-name="{safe_title}" tvg-logo="{logo}" group-title="Plex",{title}')
@@ -175,6 +172,6 @@ jobs:
           if git diff --cached --quiet; then
             echo "No changes."
           else
-            git commit -m "Update Plex CA from EPG - no Buddy"
+            git commit -m "Update Plex CA from EPG - test PLEX_TOKEN1"
             git push
           fi
