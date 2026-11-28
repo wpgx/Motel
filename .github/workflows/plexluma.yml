@@ -36,7 +36,7 @@ jobs:
           import urllib.request
           import xml.etree.ElementTree as ET
 
-          TOKEN = os.environ["PLEX_TOKEN"]
+          TOKEN = os.environ["PLEX_TOKEN1"]
           TODAY = datetime.datetime.now(datetime.timezone.utc).strftime("%Y-%m-%d")
           CHANNELS_URL = "https://plex-ca.donxman.workers.dev/epg/lineups/plex/channels"
           HEADERS = {"X-Plex-Token": TOKEN, "Accept": "application/json", "User-Agent": "Mozilla/5.0"}
