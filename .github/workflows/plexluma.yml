@@ -141,8 +141,11 @@ jobs:
                   ET.SubElement(channel_element, "icon", {"src": logo})
               total_channels += 1
               for item in items:
-                  begins = item.get("beginsAt")
-                  ends = item.get("endsAt")
+                  # Times are inside Media[0], not on the item itself
+                  media_list = item.get("Media") or []
+                  media = media_list[0] if media_list else {}
+                  begins = media.get("beginsAt") or item.get("beginsAt")
+                  ends = media.get("endsAt") or item.get("endsAt")
                   start = xmltv_time(begins)
                   stop = xmltv_time(ends)
                   if not start or not stop:
