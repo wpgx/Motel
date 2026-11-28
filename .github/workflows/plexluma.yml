@@ -72,8 +72,6 @@ jobs:
               raise last_err
 
           def xmltv_time(value):
-              # epg gives beginsAT / endsAT as ISO like 2026-11-28T12:00:00Z
-              # or sometimes as epoch seconds
               if value is None or value == "":
                   return ""
               try:
@@ -143,8 +141,8 @@ jobs:
                   ET.SubElement(channel_element, "icon", {"src": logo})
               total_channels += 1
               for item in items:
-                  begins = item.get("beginsAT")
-                  ends = item.get("endsAT")
+                  begins = item.get("beginsAt")
+                  ends = item.get("endsAt")
                   start = xmltv_time(begins)
                   stop = xmltv_time(ends)
                   if not start or not stop:
@@ -154,7 +152,6 @@ jobs:
                   title_element = ET.SubElement(programme, "title", {"lang": "en"})
                   title_element.text = str(program_title)
                   subtitle = item.get("grandparentTitle") or ""
-                  # Only add sub-title if different from title
                   if subtitle and str(subtitle) != str(program_title):
                       se = ET.SubElement(programme, "sub-title", {"lang": "en"})
                       se.text = str(subtitle)
@@ -164,7 +161,7 @@ jobs:
                       de.text = str(summary)
                   total_programmes += 1
 
-          output_file = "plexluma.xml"
+          output_file = "plex-ca.xml"
           tree = ET.ElementTree(tv)
           try:
               ET.indent(tree, space="  ")
@@ -182,7 +179,7 @@ jobs:
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
 
-          git add plexluma.xml
+          git add plex-ca.xml
 
           if git diff --cached --quiet; then
             echo "No changes to Plex guide."
