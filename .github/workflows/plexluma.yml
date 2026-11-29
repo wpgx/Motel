@@ -21,7 +21,7 @@ jobs:
         with:
           python-version: "3.x"
 
-      - name: Build Plex CA playlist + guide from EPG
+      - name: Build Plex CA guide from EPG - GUIDE ONLY
         env:
           PLEX_TOKEN: ${{ secrets.PLEX_TOKEN }}
         run: |
@@ -76,22 +76,23 @@ jobs:
           channels = channels_data.get("MediaContainer", {}).get("Channel", [])
           print(f"Found {len(channels)} Plex channels.", flush=True)
 
-          m3u_lines = ['#EXTM3U url-tvg="https://motel.deecee.ca/plex-ca.xml"']
-          m3u_count = 0
-          for ch in channels:
-              cid = str(ch.get("id") or "").strip()
-              title = str(ch.get("title") or "").strip()
-              logo = str(ch.get("thumb") or "").strip()
-              if not cid or not title:
-                  continue
-              stream = f"https://epg.provider.plex.tv/library/parts/{cid}/?X-Plex-Token={TOKEN}"
-              safe_title = title.replace('"', '')
-              m3u_lines.append(f'#EXTINF:-1 tvg-id="{cid}" tvg-name="{safe_title}" tvg-logo="{logo}" group-title="Plex",{title}')
-              m3u_lines.append(stream)
-              m3u_count += 1
-
-          open("plex-ca.m3u", "w", encoding="utf-8").write("\n".join(m3u_lines) + "\n")
-          print(f"M3U channels: {m3u_count}", flush=True)
+          # --- M3U PART TURNED OFF - GUIDE ONLY ---
+          # m3u_lines = ['#EXTM3U url-tvg="https://motel.deecee.ca/plex-ca.xml"']
+          # m3u_count = 0
+          # for ch in channels:
+          #     cid = str(ch.get("id") or "").strip()
+          #     title = str(ch.get("title") or "").strip()
+          #     logo = str(ch.get("thumb") or "").strip()
+          #     if not cid or not title:
+          #         continue
+          #     stream = f"https://epg.provider.plex.tv/library/parts/{cid}/?X-Plex-Token={TOKEN}"
+          #     safe_title = title.replace('"', '')
+          #     m3u_lines.append(f'#EXTINF:-1 tvg-id="{cid}" tvg-name="{safe_title}" tvg-logo="{logo}" group-title="Plex",{title}')
+          #     m3u_lines.append(stream)
+          #     m3u_count += 1
+          #
+          # open("plex-ca.m3u", "w", encoding="utf-8").write("\n".join(m3u_lines) + "\n")
+          # print(f"M3U channels: {m3u_count}", flush=True)
 
           def get_grid(channel):
               grid_key = str(channel.get("gridKey") or "").strip()
@@ -161,17 +162,18 @@ jobs:
           print("", flush=True)
           print(f"Channels: {total_ch}", flush=True)
           print(f"Programmes: {total_prog}", flush=True)
-          print(f"Output: plex-ca.xml + plex-ca.m3u", flush=True)
+          print(f"Output: plex-ca.xml ONLY", flush=True)
           PY
 
-      - name: Commit updated playlist + guide
+      - name: Commit updated guide ONLY
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add plex-ca.m3u plex-ca.xml
+          git add plex-ca.xml
+          # git add plex-ca.m3u  <-- TURNED OFF, guide only
           if git diff --cached --quiet; then
             echo "No changes."
           else
-            git commit -m "Update Plex CA from EPG - test PLEX_TOKEN1"
+            git commit -m "Update Plex CA guide only"
             git push
           fi
