@@ -100,10 +100,6 @@
     <display-name>FIFA+</display-name>
     <icon src="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/CABD1200008JG_20260714T041029SQUARE.png" />
   </channel>
- <channel id="dc-CABD1200013IH">
-    <display-name>World Poker Tour</display-name>
-    <icon src="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/CABD1200013IH_20250630T233009SQUARE.png" />
-  </channel>
  <channel id="dc-CA700002VS">
     <display-name>NASCAR Channel</display-name>
     <icon src="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/CA700002VS_20250523T235632SQUARE.png" />
@@ -148,13 +144,13 @@
 <display-name>Lone Star</display-name>
 <icon src="http://img.platform.wurl.dev/channel/1846/lg/f3a4fb/LG-Logo-PNG-100x100_v2.png" />
 </channel>
+ <channel id="dc-us-world_poker_tour_wpt_1">
+<display-name>World Poker Tour</display-name>
+<icon src="http://img.platform.wurl.dev/channel/2131/lg/12ce40/LG-Logo-PNG-100x100_v1.png" />
+</channel>
  <channel id="dc-us-tripleb_billiardtv_1">
 <display-name>Billiard TV</display-name>
 <icon src="http://img.platform.wurl.dev/channel/1288/lg/0bc2e9/LG-Logo-PNG-100x100_v2.png" />
-</channel>
- <channel id="dc-formula1tv_frla1_US">
-<display-name>F1 Channel</display-name>
-<icon src="https://d3bd0tgyk368z1.cloudfront.net/feeds/images/C15studio/F1_Channel_800x200_white.png" />
 </channel>
  <channel id="dc-johnnycarson_jhcrn_US">
 <display-name>Johnny Carson TV</display-name>
@@ -182,7 +178,7 @@
  <channel id="dc-400000066"><display-name>The FBI</display-name><icon src="https://canvas-lb.tubitv.com/opts/aHkRMXjL2FQbvg==/44ac2d3a-3a63-46f3-badb-fe3f8afa7600/CHgQeDoFMS4xLjlAAQ==" /></channel>
  <channel id="dc-400000105"><display-name>Nash Bridges</display-name><icon src="https://canvas-lb.tubitv.com/opts/WNnMH6qKRZWqEw==/13cb369b-10c8-4017-82f6-3658ff67b899/CHgQeDoFMS4xLjlAAQ==" /></channel>
  <channel id="dc-400000289"><display-name>FailArmy</display-name><icon src="https://canvas-lb.tubitv.com/opts/VuPsFP8P0bwjzg==/79c97537-0288-43e3-8d3d-d9aa37591d9c/CHgQeDoFMS4xLjlAAQ==" /></channel>
- <programme start="20261203161307 +0000" stop="20261204161307 +0000" channel="welcome"><title lang="en">Welcome to Cairns Motel</title></programme>
+ <programme start="20261203181619 +0000" stop="20261204181619 +0000" channel="welcome"><title lang="en">Welcome to Cairns Motel</title></programme>
  <programme channel="6a1610bebdf296985fd95603-65622ac05dbccec83a87b641" start="20261203113422 +0000" stop="20261203120617 +0000">
     <title lang="en">Backwards</title>
     <sub-title lang="en">Red Dwarf</sub-title>
@@ -1358,16 +1354,6 @@
     <sub-title lang="en">Rookie Robot</sub-title>
     <desc lang="en">Rookie is out for a walk on a beautiful day when he suddenly hears a rhythmic sound in the distance. Curious as always, he goes out to investigate and finds a young giraffe playing basketball, skillfully dribbling and bouncing the ball into a basketball hoop high in the trees. Of course, Rookie wants to join in, but he has a few things to learn before their first game. In the end, they impress each other with their skills and tricks.</desc>
   </programme>
- <programme channel="dc-6874ad743ffa5e0c917f6e20" start="20261203141900 +0000" stop="20261203151600 +0000">
-        <title>The Outer Limits</title>
-        <desc>A brilliant doctor being pursued by government agents recovers memories stolen by a top-secret program.</desc>
-        <icon src="https://images.pluto.tv/series/69300b4563142c96a934e80a/tile_1764756294667.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=660&amp;q=75&amp;w=660" />
-    </programme>
- <programme channel="dc-6874ad743ffa5e0c917f6e20" start="20261203151600 +0000" stop="20261203161200 +0000">
-        <title>The Outer Limits</title>
-        <desc>Chaos erupts when a woman develops the power to read her neighbors' minds.</desc>
-        <icon src="https://images.pluto.tv/series/69300b4563142c96a934e80a/tile_1764756294667.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=660&amp;q=75&amp;w=660" />
-    </programme>
  <programme channel="dc-6874ad743ffa5e0c917f6e20" start="20261203161200 +0000" stop="20261203170800 +0000">
         <title>The Outer Limits</title>
         <desc>A religious order secretly implants an embryo created with DNA from the Shroud of Turin into an unsuspecting woman.</desc>
@@ -1383,25 +1369,20 @@
         <desc>A concentration camp survivor (Saul Rubinek) relies on a time traveler to bring a Nazi war criminal to justice; with Alex Daikun and Lindsay Crouse.</desc>
         <icon src="https://images.pluto.tv/series/69300b4563142c96a934e80a/tile_1764756294667.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=660&amp;q=75&amp;w=660" />
     </programme>
- <programme channel="dc-62cbef9ebb857100072fc187" start="20261203150000 +0000" stop="20261203153000 +0000">
-        <title>Global News National</title>
-        <desc>Providing Canadians with the day’s top international, national, and local news stories, 24-hours a day, 365 days/week.</desc>
-        <icon src="https://images.pluto.tv/series/633fe4b65aa987000723b468/tile.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=660&amp;q=75&amp;w=660" />
+ <programme channel="dc-6874ad743ffa5e0c917f6e20" start="20261203190100 +0000" stop="20261203200400 +0000">
+        <title>The Outer Limits</title>
+        <desc>Negotiators for Earth and Gregocia, a planet inhabited by a genetically engineered race, try to build trust after a summit goes wrong.</desc>
+        <icon src="https://images.pluto.tv/series/69300b4563142c96a934e80a/tile_1764756294667.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=660&amp;q=75&amp;w=660" />
     </programme>
- <programme channel="dc-62cbef9ebb857100072fc187" start="20261203153000 +0000" stop="20261203160000 +0000">
-        <title>Global News National</title>
-        <desc>Providing Canadians with the day’s top international, national, and local news stories, 24-hours a day, 365 days/week.</desc>
-        <icon src="https://images.pluto.tv/series/633fe4b65aa987000723b468/tile.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=660&amp;q=75&amp;w=660" />
+ <programme channel="dc-6874ad743ffa5e0c917f6e20" start="20261203200400 +0000" stop="20261203205400 +0000">
+        <title>The Outer Limits</title>
+        <desc>After injecting himself with primitive DNA, a mild-mannered professor becomes bold and powerful; with Leland Orser, Jenny Levine and Greg Thirlwall.</desc>
+        <icon src="https://images.pluto.tv/series/69300b4563142c96a934e80a/tile_1764756294667.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=660&amp;q=75&amp;w=660" />
     </programme>
- <programme channel="dc-62cbef9ebb857100072fc187" start="20261203160000 +0000" stop="20261203163000 +0000">
-        <title>Global News National</title>
-        <desc>Providing Canadians with the day’s top international, national, and local news stories, 24-hours a day, 365 days/week.</desc>
-        <icon src="https://images.pluto.tv/series/633fe4b65aa987000723b468/tile.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=660&amp;q=75&amp;w=660" />
-    </programme>
- <programme channel="dc-62cbef9ebb857100072fc187" start="20261203163000 +0000" stop="20261203170000 +0000">
-        <title>Global News National</title>
-        <desc>Providing Canadians with the day’s top international, national, and local news stories, 24-hours a day, 365 days/week.</desc>
-        <icon src="https://images.pluto.tv/series/633fe4b65aa987000723b468/tile.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=660&amp;q=75&amp;w=660" />
+ <programme channel="dc-6874ad743ffa5e0c917f6e20" start="20261203205400 +0000" stop="20261203215100 +0000">
+        <title>The Outer Limits</title>
+        <desc>A high-tech building malfunctions disastrously, compelling its previously isolated inhabitants to work together to get free.</desc>
+        <icon src="https://images.pluto.tv/series/69300b4563142c96a934e80a/tile_1764756294667.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=660&amp;q=75&amp;w=660" />
     </programme>
  <programme channel="dc-62cbef9ebb857100072fc187" start="20261203170000 +0000" stop="20261203173000 +0000">
         <title>Global News National</title>
@@ -1428,20 +1409,25 @@
         <desc>Providing Canadians with the day’s top international, national, and local news stories, 24-hours a day, 365 days/week.</desc>
         <icon src="https://images.pluto.tv/series/633fe4b65aa987000723b468/tile.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=660&amp;q=75&amp;w=660" />
     </programme>
- <programme channel="dc-6874ad743ffa5e0c917f6e20" start="20261203190100 +0000" stop="20261203200400 +0000">
-        <title>The Outer Limits</title>
-        <desc>Negotiators for Earth and Gregocia, a planet inhabited by a genetically engineered race, try to build trust after a summit goes wrong.</desc>
-        <icon src="https://images.pluto.tv/series/69300b4563142c96a934e80a/tile_1764756294667.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=660&amp;q=75&amp;w=660" />
+ <programme channel="dc-62cbef9ebb857100072fc187" start="20261203193000 +0000" stop="20261203200000 +0000">
+        <title>Global News National</title>
+        <desc>Providing Canadians with the day’s top international, national, and local news stories, 24-hours a day, 365 days/week.</desc>
+        <icon src="https://images.pluto.tv/series/633fe4b65aa987000723b468/tile.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=660&amp;q=75&amp;w=660" />
     </programme>
- <programme channel="dc-6874ad743ffa5e0c917f6e20" start="20261203200400 +0000" stop="20261203205400 +0000">
-        <title>The Outer Limits</title>
-        <desc>After injecting himself with primitive DNA, a mild-mannered professor becomes bold and powerful; with Leland Orser, Jenny Levine and Greg Thirlwall.</desc>
-        <icon src="https://images.pluto.tv/series/69300b4563142c96a934e80a/tile_1764756294667.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=660&amp;q=75&amp;w=660" />
+ <programme channel="dc-62cbef9ebb857100072fc187" start="20261203200000 +0000" stop="20261203203000 +0000">
+        <title>Global News National</title>
+        <desc>Providing Canadians with the day’s top international, national, and local news stories, 24-hours a day, 365 days/week.</desc>
+        <icon src="https://images.pluto.tv/series/633fe4b65aa987000723b468/tile.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=660&amp;q=75&amp;w=660" />
     </programme>
- <programme channel="dc-6874ad743ffa5e0c917f6e20" start="20261203205400 +0000" stop="20261203215100 +0000">
-        <title>The Outer Limits</title>
-        <desc>A high-tech building malfunctions disastrously, compelling its previously isolated inhabitants to work together to get free.</desc>
-        <icon src="https://images.pluto.tv/series/69300b4563142c96a934e80a/tile_1764756294667.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=660&amp;q=75&amp;w=660" />
+ <programme channel="dc-62cbef9ebb857100072fc187" start="20261203203000 +0000" stop="20261203210000 +0000">
+        <title>Global News National</title>
+        <desc>Providing Canadians with the day’s top international, national, and local news stories, 24-hours a day, 365 days/week.</desc>
+        <icon src="https://images.pluto.tv/series/633fe4b65aa987000723b468/tile.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=660&amp;q=75&amp;w=660" />
+    </programme>
+ <programme channel="dc-62cbef9ebb857100072fc187" start="20261203210000 +0000" stop="20261203213000 +0000">
+        <title>Global News National</title>
+        <desc>Providing Canadians with the day’s top international, national, and local news stories, 24-hours a day, 365 days/week.</desc>
+        <icon src="https://images.pluto.tv/series/633fe4b65aa987000723b468/tile.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=660&amp;q=75&amp;w=660" />
     </programme>
  <programme channel="dc-6874ad743ffa5e0c917f6e20" start="20261203215100 +0000" stop="20261203224700 +0000">
         <title>The Outer Limits</title>
@@ -1453,11 +1439,6 @@
         <desc>Killed when a meteor explodes over their city, three people come back to life as geniuses with a single mission.</desc>
         <icon src="https://images.pluto.tv/series/69300b4563142c96a934e80a/tile_1764756294667.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=660&amp;q=75&amp;w=660" />
     </programme>
- <programme channel="dc-62cbef9ebb857100072fc187" start="20261203190000 +0000" stop="20261203230000 +0000">
-        <title>Global News National</title>
-        <desc>no info available</desc>
-        <icon src="https://images.pluto.tv/channels/62cbef9ebb857100072fc187/featuredImage.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=900&amp;q=75&amp;w=1600" />
-    </programme>
  <programme channel="dc-6874ad743ffa5e0c917f6e20" start="20261203235000 +0000" stop="20261204004000 +0000">
         <title>The Outer Limits</title>
         <desc>An agent assigned to nab a doctor illegally peddling a drug that can bring the dead back to life becomes hooked on it himself.</desc>
@@ -1468,15 +1449,20 @@
         <desc>Neglected by his father, a boy (Adam Hann-Byrd) finds comfort with an alien whose spaceship crash-lands on Earth; with Chris Potter, Daniel Hugh Kelly and Linda Boyd.</desc>
         <icon src="https://images.pluto.tv/series/69300b4563142c96a934e80a/tile_1764756294667.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=660&amp;q=75&amp;w=660" />
     </programme>
- <programme channel="dc-6874ad743ffa5e0c917f6e20" start="20261204013700 +0000" stop="20261204023400 +0000">
-        <title>The Outer Limits</title>
-        <desc>A man tries to rescue his grandfather from a rest home where a doctor is conducting sinister brain experiments.</desc>
-        <icon src="https://images.pluto.tv/series/69300b4563142c96a934e80a/tile_1764756294667.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=660&amp;q=75&amp;w=660" />
+ <programme channel="dc-62cbef9ebb857100072fc187" start="20261203213000 +0000" stop="20261203220000 +0000">
+        <title>Global News National</title>
+        <desc>Providing Canadians with the day’s top international, national, and local news stories, 24-hours a day, 365 days/week.</desc>
+        <icon src="https://images.pluto.tv/series/633fe4b65aa987000723b468/tile.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=660&amp;q=75&amp;w=660" />
     </programme>
- <programme channel="dc-6874ad743ffa5e0c917f6e20" start="20261204023400 +0000" stop="20261204033500 +0000">
-        <title>The Outer Limits</title>
-        <desc>Cosmic "Casablanca" tale of a cynical café owner who encounters an old flame in a world dominated by alien invaders.</desc>
-        <icon src="https://images.pluto.tv/series/69300b4563142c96a934e80a/tile_1764756294667.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=660&amp;q=75&amp;w=660" />
+ <programme channel="dc-62cbef9ebb857100072fc187" start="20261203220000 +0000" stop="20261203223000 +0000">
+        <title>Global News National</title>
+        <desc>Providing Canadians with the day’s top international, national, and local news stories, 24-hours a day, 365 days/week.</desc>
+        <icon src="https://images.pluto.tv/series/633fe4b65aa987000723b468/tile.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=660&amp;q=75&amp;w=660" />
+    </programme>
+ <programme channel="dc-62cbef9ebb857100072fc187" start="20261203223000 +0000" stop="20261203230000 +0000">
+        <title>Global News National</title>
+        <desc>Providing Canadians with the day’s top international, national, and local news stories, 24-hours a day, 365 days/week.</desc>
+        <icon src="https://images.pluto.tv/series/633fe4b65aa987000723b468/tile.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=660&amp;q=75&amp;w=660" />
     </programme>
  <programme channel="dc-62cbef9ebb857100072fc187" start="20261203230000 +0000" stop="20261203233000 +0000">
         <title>Global News National</title>
@@ -1503,6 +1489,26 @@
         <desc>Providing Canadians with the day’s top international, national, and local news stories, 24-hours a day, 365 days/week.</desc>
         <icon src="https://images.pluto.tv/series/633fe4b65aa987000723b468/tile.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=660&amp;q=75&amp;w=660" />
     </programme>
+ <programme channel="dc-6874ad743ffa5e0c917f6e20" start="20261204013700 +0000" stop="20261204023400 +0000">
+        <title>The Outer Limits</title>
+        <desc>A man tries to rescue his grandfather from a rest home where a doctor is conducting sinister brain experiments.</desc>
+        <icon src="https://images.pluto.tv/series/69300b4563142c96a934e80a/tile_1764756294667.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=660&amp;q=75&amp;w=660" />
+    </programme>
+ <programme channel="dc-6874ad743ffa5e0c917f6e20" start="20261204023400 +0000" stop="20261204033500 +0000">
+        <title>The Outer Limits</title>
+        <desc>Cosmic "Casablanca" tale of a cynical café owner who encounters an old flame in a world dominated by alien invaders.</desc>
+        <icon src="https://images.pluto.tv/series/69300b4563142c96a934e80a/tile_1764756294667.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=660&amp;q=75&amp;w=660" />
+    </programme>
+ <programme channel="dc-6874ad743ffa5e0c917f6e20" start="20261204033500 +0000" stop="20261204042700 +0000">
+        <title>The Outer Limits</title>
+        <desc>A detective investigates which one of two unusual suspects has committed a series of murders, and whether they are even human.</desc>
+        <icon src="https://images.pluto.tv/series/69300b4563142c96a934e80a/tile_1764756294667.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=660&amp;q=75&amp;w=660" />
+    </programme>
+ <programme channel="dc-6874ad743ffa5e0c917f6e20" start="20261204042700 +0000" stop="20261204052300 +0000">
+        <title>The Outer Limits</title>
+        <desc>A man convicted of murder tries to prove his innocence while being hunted by the victim's sister on a top-rated TV show.</desc>
+        <icon src="https://images.pluto.tv/series/69300b4563142c96a934e80a/tile_1764756294667.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=660&amp;q=75&amp;w=660" />
+    </programme>
  <programme channel="dc-62cbef9ebb857100072fc187" start="20261204013000 +0000" stop="20261204020000 +0000">
         <title>Global News National</title>
         <desc>Providing Canadians with the day’s top international, national, and local news stories, 24-hours a day, 365 days/week.</desc>
@@ -1522,26 +1528,6 @@
         <title>Global News National</title>
         <desc>Providing Canadians with the day’s top international, national, and local news stories, 24-hours a day, 365 days/week.</desc>
         <icon src="https://images.pluto.tv/series/633fe4b65aa987000723b468/tile.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=660&amp;q=75&amp;w=660" />
-    </programme>
- <programme channel="dc-6874ad743ffa5e0c917f6e20" start="20261204033500 +0000" stop="20261204042700 +0000">
-        <title>The Outer Limits</title>
-        <desc>A detective investigates which one of two unusual suspects has committed a series of murders, and whether they are even human.</desc>
-        <icon src="https://images.pluto.tv/series/69300b4563142c96a934e80a/tile_1764756294667.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=660&amp;q=75&amp;w=660" />
-    </programme>
- <programme channel="dc-6874ad743ffa5e0c917f6e20" start="20261204042700 +0000" stop="20261204052300 +0000">
-        <title>The Outer Limits</title>
-        <desc>A man convicted of murder tries to prove his innocence while being hunted by the victim's sister on a top-rated TV show.</desc>
-        <icon src="https://images.pluto.tv/series/69300b4563142c96a934e80a/tile_1764756294667.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=660&amp;q=75&amp;w=660" />
-    </programme>
- <programme channel="dc-6874ad743ffa5e0c917f6e20" start="20261204052300 +0000" stop="20261204062000 +0000">
-        <title>The Outer Limits</title>
-        <desc>A mysterious stranger arrives in a small town bearing weapons that turn people into killing machines.</desc>
-        <icon src="https://images.pluto.tv/series/69300b4563142c96a934e80a/tile_1764756294667.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=660&amp;q=75&amp;w=660" />
-    </programme>
- <programme channel="dc-6874ad743ffa5e0c917f6e20" start="20261204062000 +0000" stop="20261204071600 +0000">
-        <title>The Outer Limits</title>
-        <desc>A man finds a device that allows him to change his image; with Adam Goldberg, Christina Cox, Antonio Sabato, Deanna Milligan and Linden Banks.</desc>
-        <icon src="https://images.pluto.tv/series/69300b4563142c96a934e80a/tile_1764756294667.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=660&amp;q=75&amp;w=660" />
     </programme>
  <programme channel="dc-62cbef9ebb857100072fc187" start="20261204033000 +0000" stop="20261204040000 +0000">
         <title>Global News National</title>
@@ -1563,6 +1549,11 @@
         <desc>Providing Canadians with the day’s top international, national, and local news stories, 24-hours a day, 365 days/week.</desc>
         <icon src="https://images.pluto.tv/series/633fe4b65aa987000723b468/tile.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=660&amp;q=75&amp;w=660" />
     </programme>
+ <programme channel="dc-6874ad743ffa5e0c917f6e20" start="20261204050000 +0000" stop="20261204090000 +0000">
+        <title>The Outer Limits</title>
+        <desc>no info available</desc>
+        <icon src="https://images.pluto.tv/channels/6874ad743ffa5e0c917f6e20/featuredImage_1756200180819.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=900&amp;q=75&amp;w=1600" />
+    </programme>
  <programme channel="dc-62cbef9ebb857100072fc187" start="20261204053000 +0000" stop="20261204060000 +0000">
         <title>Global News National</title>
         <desc>Providing Canadians with the day’s top international, national, and local news stories, 24-hours a day, 365 days/week.</desc>
@@ -1582,26 +1573,6 @@
         <title>Global News National</title>
         <desc>Providing Canadians with the day’s top international, national, and local news stories, 24-hours a day, 365 days/week.</desc>
         <icon src="https://images.pluto.tv/series/633fe4b65aa987000723b468/tile.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=660&amp;q=75&amp;w=660" />
-    </programme>
- <programme channel="dc-6874ad743ffa5e0c917f6e20" start="20261204071600 +0000" stop="20261204081300 +0000">
-        <title>The Outer Limits</title>
-        <desc>A rescue crew starts going suicidally insane after boarding a derelict interplanetary battleship.</desc>
-        <icon src="https://images.pluto.tv/series/69300b4563142c96a934e80a/tile_1764756294667.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=660&amp;q=75&amp;w=660" />
-    </programme>
- <programme channel="dc-6874ad743ffa5e0c917f6e20" start="20261204081300 +0000" stop="20261204090900 +0000">
-        <title>The Outer Limits</title>
-        <desc>Traveling forward in time, a scientist discovers his wife has been murdered and he is the prime suspect.</desc>
-        <icon src="https://images.pluto.tv/series/69300b4563142c96a934e80a/tile_1764756294667.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=660&amp;q=75&amp;w=660" />
-    </programme>
- <programme channel="dc-6874ad743ffa5e0c917f6e20" start="20261204090900 +0000" stop="20261204100600 +0000">
-        <title>The Outer Limits</title>
-        <desc>A blind man regains his sight, discovering he can see an alien woman who is invisible to others; with Mackenzie Astin, Rebecca Jenkins, Obba Babatunde, Claire Rankin and Peter Wingfield.</desc>
-        <icon src="https://images.pluto.tv/series/69300b4563142c96a934e80a/tile_1764756294667.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=660&amp;q=75&amp;w=660" />
-    </programme>
- <programme channel="dc-6874ad743ffa5e0c917f6e20" start="20261204100600 +0000" stop="20261204110200 +0000">
-        <title>The Outer Limits</title>
-        <desc>A small-town vet probes links between fast-breeding tumors and genetically engineered corn.</desc>
-        <icon src="https://images.pluto.tv/series/69300b4563142c96a934e80a/tile_1764756294667.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=660&amp;q=75&amp;w=660" />
     </programme>
  <programme channel="dc-62cbef9ebb857100072fc187" start="20261204073000 +0000" stop="20261204080000 +0000">
         <title>Global News National</title>
@@ -1623,6 +1594,36 @@
         <desc>Providing Canadians with the day’s top international, national, and local news stories, 24-hours a day, 365 days/week.</desc>
         <icon src="https://images.pluto.tv/series/633fe4b65aa987000723b468/tile.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=660&amp;q=75&amp;w=660" />
     </programme>
+ <programme channel="dc-6874ad743ffa5e0c917f6e20" start="20261204081300 +0000" stop="20261204090900 +0000">
+        <title>The Outer Limits</title>
+        <desc>Traveling forward in time, a scientist discovers his wife has been murdered and he is the prime suspect.</desc>
+        <icon src="https://images.pluto.tv/series/69300b4563142c96a934e80a/tile_1764756294667.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=660&amp;q=75&amp;w=660" />
+    </programme>
+ <programme channel="dc-6874ad743ffa5e0c917f6e20" start="20261204090900 +0000" stop="20261204100600 +0000">
+        <title>The Outer Limits</title>
+        <desc>A blind man regains his sight, discovering he can see an alien woman who is invisible to others; with Mackenzie Astin, Rebecca Jenkins, Obba Babatunde, Claire Rankin and Peter Wingfield.</desc>
+        <icon src="https://images.pluto.tv/series/69300b4563142c96a934e80a/tile_1764756294667.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=660&amp;q=75&amp;w=660" />
+    </programme>
+ <programme channel="dc-6874ad743ffa5e0c917f6e20" start="20261204100600 +0000" stop="20261204110200 +0000">
+        <title>The Outer Limits</title>
+        <desc>A small-town vet probes links between fast-breeding tumors and genetically engineered corn.</desc>
+        <icon src="https://images.pluto.tv/series/69300b4563142c96a934e80a/tile_1764756294667.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=660&amp;q=75&amp;w=660" />
+    </programme>
+ <programme channel="dc-6874ad743ffa5e0c917f6e20" start="20261204110200 +0000" stop="20261204115900 +0000">
+        <title>The Outer Limits</title>
+        <desc>A man builds a robot to replace his deceased son; with Joel Grey, Mikela J. Mikael, Cathy Weseluck and Hiro Kanagawa.</desc>
+        <icon src="https://images.pluto.tv/series/69300b4563142c96a934e80a/tile_1764756294667.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=660&amp;q=75&amp;w=660" />
+    </programme>
+ <programme channel="dc-6874ad743ffa5e0c917f6e20" start="20261204115900 +0000" stop="20261204125600 +0000">
+        <title>The Outer Limits</title>
+        <desc>Two lovers living in an oppressive future society try to connect even though they've only seen each other as holograms.</desc>
+        <icon src="https://images.pluto.tv/series/69300b4563142c96a934e80a/tile_1764756294667.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=660&amp;q=75&amp;w=660" />
+    </programme>
+ <programme channel="dc-6874ad743ffa5e0c917f6e20" start="20261204125600 +0000" stop="20261204135200 +0000">
+        <title>The Outer Limits</title>
+        <desc>A mysterious stranger who claims to have a piece of an alien spaceship causes paranoia and chaos at a UFO convention.</desc>
+        <icon src="https://images.pluto.tv/series/69300b4563142c96a934e80a/tile_1764756294667.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=660&amp;q=75&amp;w=660" />
+    </programme>
  <programme channel="dc-62cbef9ebb857100072fc187" start="20261204093000 +0000" stop="20261204100000 +0000">
         <title>Global News National</title>
         <desc>Providing Canadians with the day’s top international, national, and local news stories, 24-hours a day, 365 days/week.</desc>
@@ -1642,31 +1643,6 @@
         <title>Global News National</title>
         <desc>Providing Canadians with the day’s top international, national, and local news stories, 24-hours a day, 365 days/week.</desc>
         <icon src="https://images.pluto.tv/series/633fe4b65aa987000723b468/tile.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=660&amp;q=75&amp;w=660" />
-    </programme>
- <programme channel="dc-6874ad743ffa5e0c917f6e20" start="20261204110200 +0000" stop="20261204115900 +0000">
-        <title>The Outer Limits</title>
-        <desc>A man builds a robot to replace his deceased son; with Joel Grey, Mikela J. Mikael, Cathy Weseluck and Hiro Kanagawa.</desc>
-        <icon src="https://images.pluto.tv/series/69300b4563142c96a934e80a/tile_1764756294667.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=660&amp;q=75&amp;w=660" />
-    </programme>
- <programme channel="dc-6874ad743ffa5e0c917f6e20" start="20261204115900 +0000" stop="20261204125600 +0000">
-        <title>The Outer Limits</title>
-        <desc>Two lovers living in an oppressive future society try to connect even though they've only seen each other as holograms.</desc>
-        <icon src="https://images.pluto.tv/series/69300b4563142c96a934e80a/tile_1764756294667.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=660&amp;q=75&amp;w=660" />
-    </programme>
- <programme channel="dc-6874ad743ffa5e0c917f6e20" start="20261204125600 +0000" stop="20261204135200 +0000">
-        <title>The Outer Limits</title>
-        <desc>A mysterious stranger who claims to have a piece of an alien spaceship causes paranoia and chaos at a UFO convention.</desc>
-        <icon src="https://images.pluto.tv/series/69300b4563142c96a934e80a/tile_1764756294667.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=660&amp;q=75&amp;w=660" />
-    </programme>
- <programme channel="dc-6874ad743ffa5e0c917f6e20" start="20261204135200 +0000" stop="20261204144900 +0000">
-        <title>The Outer Limits</title>
-        <desc>After recovering from a near-fatal head injury, a woman realizes her body is being taken over by a second brain the remnants of a Siamese twin that was absorbed into her body.</desc>
-        <icon src="https://images.pluto.tv/series/69300b4563142c96a934e80a/tile_1764756294667.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=660&amp;q=75&amp;w=660" />
-    </programme>
- <programme channel="dc-6874ad743ffa5e0c917f6e20" start="20261204144900 +0000" stop="20261204154500 +0000">
-        <title>The Outer Limits</title>
-        <desc>An intelligent military android makes a bid for freedom, guided from beyond the grave by its pacifist inventor.</desc>
-        <icon src="https://images.pluto.tv/series/69300b4563142c96a934e80a/tile_1764756294667.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=660&amp;q=75&amp;w=660" />
     </programme>
  <programme channel="dc-62cbef9ebb857100072fc187" start="20261204113000 +0000" stop="20261204120000 +0000">
         <title>Global News National</title>
@@ -1688,6 +1664,26 @@
         <desc>Providing Canadians with the day’s top international, national, and local news stories, 24-hours a day, 365 days/week.</desc>
         <icon src="https://images.pluto.tv/series/633fe4b65aa987000723b468/tile.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=660&amp;q=75&amp;w=660" />
     </programme>
+ <programme channel="dc-6874ad743ffa5e0c917f6e20" start="20261204135200 +0000" stop="20261204144900 +0000">
+        <title>The Outer Limits</title>
+        <desc>After recovering from a near-fatal head injury, a woman realizes her body is being taken over by a second brain the remnants of a Siamese twin that was absorbed into her body.</desc>
+        <icon src="https://images.pluto.tv/series/69300b4563142c96a934e80a/tile_1764756294667.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=660&amp;q=75&amp;w=660" />
+    </programme>
+ <programme channel="dc-6874ad743ffa5e0c917f6e20" start="20261204144900 +0000" stop="20261204154500 +0000">
+        <title>The Outer Limits</title>
+        <desc>An intelligent military android makes a bid for freedom, guided from beyond the grave by its pacifist inventor.</desc>
+        <icon src="https://images.pluto.tv/series/69300b4563142c96a934e80a/tile_1764756294667.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=660&amp;q=75&amp;w=660" />
+    </programme>
+ <programme channel="dc-6874ad743ffa5e0c917f6e20" start="20261204154500 +0000" stop="20261204164200 +0000">
+        <title>The Outer Limits</title>
+        <desc>A mysterious woman visits a presidential candidate on his plane, saying she has come from the future to save his life.</desc>
+        <icon src="https://images.pluto.tv/series/69300b4563142c96a934e80a/tile_1764756294667.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=660&amp;q=75&amp;w=660" />
+    </programme>
+ <programme channel="dc-6874ad743ffa5e0c917f6e20" start="20261204164200 +0000" stop="20261204173800 +0000">
+        <title>The Outer Limits</title>
+        <desc>A space salvage crew gets a deadly history lesson from a genocidal militia leader supposedly executed 150 years earlier.</desc>
+        <icon src="https://images.pluto.tv/series/69300b4563142c96a934e80a/tile_1764756294667.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=660&amp;q=75&amp;w=660" />
+    </programme>
  <programme channel="dc-62cbef9ebb857100072fc187" start="20261204133000 +0000" stop="20261204140000 +0000">
         <title>Global News National</title>
         <desc>Providing Canadians with the day’s top international, national, and local news stories, 24-hours a day, 365 days/week.</desc>
@@ -1708,25 +1704,45 @@
         <desc>Providing Canadians with the day’s top international, national, and local news stories, 24-hours a day, 365 days/week.</desc>
         <icon src="https://images.pluto.tv/series/633fe4b65aa987000723b468/tile.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=660&amp;q=75&amp;w=660" />
     </programme>
- <programme channel="dc-6874ad743ffa5e0c917f6e20" start="20261204154500 +0000" stop="20261204190000 +0000">
+ <programme channel="dc-62cbef9ebb857100072fc187" start="20261204153000 +0000" stop="20261204160000 +0000">
+        <title>Global News National</title>
+        <desc>Providing Canadians with the day’s top international, national, and local news stories, 24-hours a day, 365 days/week.</desc>
+        <icon src="https://images.pluto.tv/series/633fe4b65aa987000723b468/tile.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=660&amp;q=75&amp;w=660" />
+    </programme>
+ <programme channel="dc-62cbef9ebb857100072fc187" start="20261204160000 +0000" stop="20261204163000 +0000">
+        <title>Global News National</title>
+        <desc>Providing Canadians with the day’s top international, national, and local news stories, 24-hours a day, 365 days/week.</desc>
+        <icon src="https://images.pluto.tv/series/633fe4b65aa987000723b468/tile.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=660&amp;q=75&amp;w=660" />
+    </programme>
+ <programme channel="dc-62cbef9ebb857100072fc187" start="20261204163000 +0000" stop="20261204170000 +0000">
+        <title>Global News National</title>
+        <desc>Providing Canadians with the day’s top international, national, and local news stories, 24-hours a day, 365 days/week.</desc>
+        <icon src="https://images.pluto.tv/series/633fe4b65aa987000723b468/tile.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=660&amp;q=75&amp;w=660" />
+    </programme>
+ <programme channel="dc-62cbef9ebb857100072fc187" start="20261204170000 +0000" stop="20261204173000 +0000">
+        <title>Global News National</title>
+        <desc>Providing Canadians with the day’s top international, national, and local news stories, 24-hours a day, 365 days/week.</desc>
+        <icon src="https://images.pluto.tv/series/633fe4b65aa987000723b468/tile.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=660&amp;q=75&amp;w=660" />
+    </programme>
+ <programme channel="dc-6874ad743ffa5e0c917f6e20" start="20261204173800 +0000" stop="20261204210000 +0000">
         <title>The Outer Limits</title>
         <desc>no info available</desc>
         <icon src="https://images.pluto.tv/channels/6874ad743ffa5e0c917f6e20/featuredImage_1756200180819.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=900&amp;q=75&amp;w=1600" />
     </programme>
- <programme channel="dc-62cbef9ebb857100072fc187" start="20261204153000 +0000" stop="20261204190000 +0000">
+ <programme channel="dc-62cbef9ebb857100072fc187" start="20261204173000 +0000" stop="20261204180000 +0000">
+        <title>Global News National</title>
+        <desc>Providing Canadians with the day’s top international, national, and local news stories, 24-hours a day, 365 days/week.</desc>
+        <icon src="https://images.pluto.tv/series/633fe4b65aa987000723b468/tile.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=660&amp;q=75&amp;w=660" />
+    </programme>
+ <programme channel="dc-62cbef9ebb857100072fc187" start="20261204180000 +0000" stop="20261204183000 +0000">
+        <title>Global News National</title>
+        <desc>Providing Canadians with the day’s top international, national, and local news stories, 24-hours a day, 365 days/week.</desc>
+        <icon src="https://images.pluto.tv/series/633fe4b65aa987000723b468/tile.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=660&amp;q=75&amp;w=660" />
+    </programme>
+ <programme channel="dc-62cbef9ebb857100072fc187" start="20261204183000 +0000" stop="20261204210000 +0000">
         <title>Global News National</title>
         <desc>no info available</desc>
         <icon src="https://images.pluto.tv/channels/62cbef9ebb857100072fc187/featuredImage.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=900&amp;q=75&amp;w=1600" />
-    </programme>
- <programme channel="dc-5421f71da6af422839419cb3" start="20261203150000 +0000" stop="20261203160000 +0000">
-        <title>In Case You Missed It</title>
-        <desc>Check out the most interesting and unforgettable moments from CNN… in case you missed it!</desc>
-        <icon src="https://images.pluto.tv/series/685d695d9d079f48dbe9bb62/tile_1785190101934.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=660&amp;q=75&amp;w=660" />
-    </programme>
- <programme channel="dc-5421f71da6af422839419cb3" start="20261203160000 +0000" stop="20261203170000 +0000">
-        <title>CNN Headline Express</title>
-        <desc>The biggest headlines and most buzzworthy stories with live updates throughout the day.</desc>
-        <icon src="https://images.pluto.tv/series/685d695d0186ecea3a4ad398/tile_1785190100942.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=660&amp;q=75&amp;w=660" />
     </programme>
  <programme channel="dc-5421f71da6af422839419cb3" start="20261203170000 +0000" stop="20261203180000 +0000">
         <title>CNN Headline Express</title>
@@ -1753,20 +1769,10 @@
         <desc>Captivating and intriguing local stories from around the U.S. all in one place.</desc>
         <icon src="https://images.pluto.tv/series/685d695e34bc8091770f9c64/tile_1785190101335.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=660&amp;q=75&amp;w=660" />
     </programme>
- <programme channel="dc-5421f71da6af422839419cb3" start="20261203220000 +0000" stop="20261203230000 +0000">
-        <title>CNN Headline Express</title>
-        <desc>The biggest headlines and most buzzworthy stories with live updates throughout the day.</desc>
-        <icon src="https://images.pluto.tv/series/685d695d0186ecea3a4ad398/tile_1785190100942.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=660&amp;q=75&amp;w=660" />
-    </programme>
- <programme channel="dc-5421f71da6af422839419cb3" start="20261203230000 +0000" stop="20261204000000 +0000">
-        <title>CNN Headline Express</title>
-        <desc>The biggest headlines and most buzzworthy stories with live updates throughout the day.</desc>
-        <icon src="https://images.pluto.tv/series/685d695d0186ecea3a4ad398/tile_1785190100942.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=660&amp;q=75&amp;w=660" />
-    </programme>
- <programme channel="dc-5421f71da6af422839419cb3" start="20261204000000 +0000" stop="20261204010000 +0000">
-        <title>CNN Headline Express</title>
-        <desc>The biggest headlines and most buzzworthy stories with live updates throughout the day.</desc>
-        <icon src="https://images.pluto.tv/series/685d695d0186ecea3a4ad398/tile_1785190100942.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=660&amp;q=75&amp;w=660" />
+ <programme channel="dc-5421f71da6af422839419cb3" start="20261203210000 +0000" stop="20261204010000 +0000">
+        <title>CNN HEADLINES</title>
+        <desc>no info available</desc>
+        <icon src="https://images.pluto.tv/channels/5421f71da6af422839419cb3/featuredImage_1755034025648.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=900&amp;q=75&amp;w=1600" />
     </programme>
  <programme channel="dc-5421f71da6af422839419cb3" start="20261204010000 +0000" stop="20261204020000 +0000">
         <title>In Case You Missed It</title>
@@ -1848,38 +1854,16 @@
         <desc>The biggest headlines and most buzzworthy stories with live updates throughout the day.</desc>
         <icon src="https://images.pluto.tv/series/685d695d0186ecea3a4ad398/tile_1785190100942.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=660&amp;q=75&amp;w=660" />
     </programme>
- <programme channel="dc-5421f71da6af422839419cb3" start="20261204170000 +0000" stop="20261204190000 +0000">
+ <programme channel="dc-5421f71da6af422839419cb3" start="20261204170000 +0000" stop="20261204180000 +0000">
+        <title>CNN Headline Express</title>
+        <desc>The biggest headlines and most buzzworthy stories with live updates throughout the day.</desc>
+        <icon src="https://images.pluto.tv/series/685d695d0186ecea3a4ad398/tile_1785190100942.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=660&amp;q=75&amp;w=660" />
+    </programme>
+ <programme channel="dc-5421f71da6af422839419cb3" start="20261204180000 +0000" stop="20261204210000 +0000">
         <title>CNN HEADLINES</title>
         <desc>no info available</desc>
         <icon src="https://images.pluto.tv/channels/5421f71da6af422839419cb3/featuredImage_1755034025648.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=900&amp;q=75&amp;w=1600" />
     </programme>
- <programme channel="dc-CA1400004AE" start="20261203150000 +0000" stop="20261203153000 +0000">
-    <title>CTV National News with Sandie Rinaldo</title>
-    <sub-title>CTV National News with Sandie Rinaldo for Wednesday, December 2, 2026</sub-title>
-    <desc>Watch CTV National News with Sandie Rinaldo</desc>
-    <icon src="https://tvpnlogopus.samsungcloud.tv/platform/image/contents/vc/00/LINEAR/CA_USQT620324A_3488070300_0_20260917T113420671Z_26_imageprocessorclient-tvplus-linear-6b56cc9f55-2kdtt.jpeg" />
-    <rating>
-      <value>NA</value>
-    </rating>
-  </programme>
- <programme channel="dc-CA1400004AE" start="20261203153000 +0000" stop="20261203160000 +0000">
-    <title>CTV News</title>
-    <sub-title>CTV News: Your Canada for Thursday, Dec. 3, 2026</sub-title>
-    <desc>Stories that showcase what makes Canada unique.</desc>
-    <icon src="https://tvpnlogopus.samsungcloud.tv/platform/image/contents/vc/00/LINEAR/CA_USQT620324A_3488014668_0_20260917T113421205Z_63_imageprocessorclient-tvplus-linear-6b56cc9f55-2kdtt.jpeg" />
-    <rating>
-      <value>NA</value>
-    </rating>
-  </programme>
- <programme channel="dc-CA1400004AE" start="20261203160000 +0000" stop="20261203170000 +0000">
-    <title>CTV News</title>
-    <sub-title>CTV News Vancouver at Six for Wednesday, Dec. 2, 2026</sub-title>
-    <desc>CTV News Vancouver at Six</desc>
-    <icon src="https://tvpnlogopus.samsungcloud.tv/platform/image/contents/vc/00/LINEAR/CA_USQT620324A_3488028932_0_20260917T113423268Z_86_imageprocessorclient-tvplus-linear-6b56cc9f55-2kdtt.jpeg" />
-    <rating>
-      <value>NA</value>
-    </rating>
-  </programme>
  <programme channel="dc-CA1400004AE" start="20261203170000 +0000" stop="20261203173000 +0000">
     <title>CTV National News with Omar Sachedina</title>
     <sub-title>CTV National News for Wednesday, December 2, 2026</sub-title>
@@ -1925,19 +1909,20 @@
       <value>NA</value>
     </rating>
   </programme>
- <programme channel="dc-CA390002621" start="20261203140000 +0000" stop="20261203160000 +0000">
-    <title>CBS News 24/7</title>
-    <sub-title>Mornings</sub-title>
-    <desc>CBS News CA</desc>
-    <icon src="https://tvpnlogopus.samsungcloud.tv/platform/image/contents/vc/00/LINEAR/CA_USQT620324A_3064762068_0_20260616T223530908Z_20_imageprocessorclient-tvplus-linear-75df688c49-ssd94.jpeg" />
+ <programme channel="dc-CA1400004AE" start="20261203213000 +0000" stop="20261203230000 +0000">
+    <title>CTV News</title>
+    <sub-title>CTV News: Across Canada for Thursday, Dec. 3, 2026</sub-title>
+    <desc>Top stories from coast-to-coast as reported by CTV News local journalists across Canada.</desc>
+    <icon src="https://tvpnlogopus.samsungcloud.tv/platform/image/contents/vc/00/LINEAR/CA_USQT620324A_3488014667_0_20260917T113422262Z_47_imageprocessorclient-tvplus-linear-6b56cc9f55-2kdtt.jpeg" />
     <rating>
       <value>NA</value>
     </rating>
   </programme>
- <programme channel="dc-CA390002621" start="20261203160000 +0000" stop="20261203170000 +0000">
-    <title>CBS News 24/7</title>
-    <desc>Coverage, reporting and storytelling from CBS News and Stations  a look at how news coverage comes together.</desc>
-    <icon src="https://tvpnlogopus.samsungcloud.tv/platform/image/contents/vc/00/LINEAR/CA_USQT620324A_3064740595_0_20260616T223530706Z_74_imageprocessorclient-tvplus-linear-75df688c49-ssd94.jpeg" />
+ <programme channel="dc-CA1400004AE" start="20261203230000 +0000" stop="20261203233000 +0000">
+    <title>CTV National News with Omar Sachedina</title>
+    <sub-title>CTV National News for Wednesday, December 2, 2026</sub-title>
+    <desc>CTV National News with Omar Sachedina is Canada's #1 national newscast</desc>
+    <icon src="https://tvpnlogopus.samsungcloud.tv/platform/image/contents/vc/00/LINEAR/CA_USQT620324A_3488027982_0_20260917T113423264Z_90_imageprocessorclient-tvplus-linear-6b56cc9f55-2kdtt.jpeg" />
     <rating>
       <value>NA</value>
     </rating>
@@ -1982,36 +1967,20 @@
       <value>NA</value>
     </rating>
   </programme>
- <programme channel="dc-CA4600007UE" start="20261203150000 +0000" stop="20261203153000 +0000">
-    <title>Nova Scotia Now</title>
-    <desc>News, investigations and community stories in Nova Scotia and beyond.</desc>
-    <icon src="https://tvpnlogopus.samsungcloud.tv/platform/image/contents/vc/00/LINEAR/CA_USQT620324A_558093603_0_20241218T055251911Z_1_imageprocessorclient-tvplus-linear-5dc4fd45f6-ftks4.jpeg" />
+ <programme channel="dc-CA390002621" start="20261203220000 +0000" stop="20261203230000 +0000">
+    <title>The Takeout with Major Garrett</title>
+    <desc>The Takeout is a new spin on the widely acclaimed podcast hosted by CBS News Chief Washington Correspondent Major Garrett. A daily streaming show that harnesses the best of CBS News's political reporting and lives comfortably in deep discussions of economics, pop culture, sports and technology.</desc>
+    <icon src="https://tvpnlogopus.samsungcloud.tv/platform/image/contents/vc/00/LINEAR/CA_USQT620324A_3064713606_0_20260616T223529421Z_90_imageprocessorclient-tvplus-linear-75df688c49-ssd94.jpeg" />
     <rating>
-      <value>G</value>
+      <value>NA</value>
     </rating>
   </programme>
- <programme channel="dc-CA4600007UE" start="20261203153000 +0000" stop="20261203160000 +0000">
-    <title>Nova Scotia Now</title>
-    <desc>News, investigations and community stories in Nova Scotia and beyond.</desc>
-    <icon src="https://tvpnlogopus.samsungcloud.tv/platform/image/contents/vc/00/LINEAR/CA_USQT620324A_558093603_0_20241218T055251911Z_1_imageprocessorclient-tvplus-linear-5dc4fd45f6-ftks4.jpeg" />
+ <programme channel="dc-CA390002621" start="20261203230000 +0000" stop="20261204000000 +0000">
+    <title>The Daily Report</title>
+    <desc>The Daily Report on CBS News features original interviews and insights on the most important, urgent and interesting stories of the day.</desc>
+    <icon src="https://tvpnlogopus.samsungcloud.tv/platform/image/contents/vc/00/LINEAR/CA_USQT620324A_3064731972_0_20260616T223534078Z_86_imageprocessorclient-tvplus-linear-75df688c49-ssd94.jpeg" />
     <rating>
-      <value>G</value>
-    </rating>
-  </programme>
- <programme channel="dc-CA4600007UE" start="20261203160000 +0000" stop="20261203163000 +0000">
-    <title>Nova Scotia Now</title>
-    <desc>News, investigations and community stories in Nova Scotia and beyond.</desc>
-    <icon src="https://tvpnlogopus.samsungcloud.tv/platform/image/contents/vc/00/LINEAR/CA_USQT620324A_558093603_0_20241218T055251911Z_1_imageprocessorclient-tvplus-linear-5dc4fd45f6-ftks4.jpeg" />
-    <rating>
-      <value>G</value>
-    </rating>
-  </programme>
- <programme channel="dc-CA4600007UE" start="20261203163000 +0000" stop="20261203170000 +0000">
-    <title>Nova Scotia Now</title>
-    <desc>News, investigations and community stories in Nova Scotia and beyond.</desc>
-    <icon src="https://tvpnlogopus.samsungcloud.tv/platform/image/contents/vc/00/LINEAR/CA_USQT620324A_558093603_0_20241218T055251911Z_1_imageprocessorclient-tvplus-linear-5dc4fd45f6-ftks4.jpeg" />
-    <rating>
-      <value>G</value>
+      <value>NA</value>
     </rating>
   </programme>
  <programme channel="dc-CA4600007UE" start="20261203170000 +0000" stop="20261203173000 +0000">
@@ -2086,34 +2055,26 @@
       <value>G</value>
     </rating>
   </programme>
- <programme channel="dc-CA4600002Z5" start="20261203150000 +0000" stop="20261203153000 +0000">
-    <title>PEI Now</title>
-    <desc>News, investigations and community stories in PEI and beyond.</desc>
-    <icon src="https://tvpnlogopus.samsungcloud.tv/platform/image/contents/vc/00/LINEAR/CA_USQT620324A_554405903_0_20241217T114622203Z_40_imageprocessorclient-tvplus-linear-5dc4fd45f6-fqr4t.jpeg" />
+ <programme channel="dc-CA4600007UE" start="20261203213000 +0000" stop="20261203220000 +0000">
+    <title>Nova Scotia Now</title>
+    <desc>News, investigations and community stories in Nova Scotia and beyond.</desc>
+    <icon src="https://tvpnlogopus.samsungcloud.tv/platform/image/contents/vc/00/LINEAR/CA_USQT620324A_558093603_0_20241218T055251911Z_1_imageprocessorclient-tvplus-linear-5dc4fd45f6-ftks4.jpeg" />
     <rating>
       <value>G</value>
     </rating>
   </programme>
- <programme channel="dc-CA4600002Z5" start="20261203153000 +0000" stop="20261203160000 +0000">
-    <title>PEI Now</title>
-    <desc>News, investigations and community stories in PEI and beyond.</desc>
-    <icon src="https://tvpnlogopus.samsungcloud.tv/platform/image/contents/vc/00/LINEAR/CA_USQT620324A_554405903_0_20241217T114622203Z_40_imageprocessorclient-tvplus-linear-5dc4fd45f6-fqr4t.jpeg" />
+ <programme channel="dc-CA4600007UE" start="20261203220000 +0000" stop="20261203230000 +0000">
+    <title>CBC Nova Scotia News</title>
+    <desc>Tom Murphy and Amy Smith bring Nova Scotians news and weather every weeknight.</desc>
+    <icon src="https://tvpnlogopus.samsungcloud.tv/platform/image/contents/vc/00/LINEAR/CA_USQT620324A_558093600_0_20241218T055251911Z_34_imageprocessorclient-tvplus-linear-5dc4fd45f6-ftks4.jpeg" />
     <rating>
       <value>G</value>
     </rating>
   </programme>
- <programme channel="dc-CA4600002Z5" start="20261203160000 +0000" stop="20261203163000 +0000">
-    <title>PEI Now</title>
-    <desc>News, investigations and community stories in PEI and beyond.</desc>
-    <icon src="https://tvpnlogopus.samsungcloud.tv/platform/image/contents/vc/00/LINEAR/CA_USQT620324A_554405903_0_20241217T114622203Z_40_imageprocessorclient-tvplus-linear-5dc4fd45f6-fqr4t.jpeg" />
-    <rating>
-      <value>G</value>
-    </rating>
-  </programme>
- <programme channel="dc-CA4600002Z5" start="20261203163000 +0000" stop="20261203170000 +0000">
-    <title>PEI Now</title>
-    <desc>News, investigations and community stories in PEI and beyond.</desc>
-    <icon src="https://tvpnlogopus.samsungcloud.tv/platform/image/contents/vc/00/LINEAR/CA_USQT620324A_554405903_0_20241217T114622203Z_40_imageprocessorclient-tvplus-linear-5dc4fd45f6-fqr4t.jpeg" />
+ <programme channel="dc-CA4600007UE" start="20261203230000 +0000" stop="20261204000000 +0000">
+    <title>CBC Nova Scotia News</title>
+    <desc>Tom Murphy and Amy Smith bring Nova Scotians news and weather every weeknight.</desc>
+    <icon src="https://tvpnlogopus.samsungcloud.tv/platform/image/contents/vc/00/LINEAR/CA_USQT620324A_558093600_0_20241218T055251911Z_34_imageprocessorclient-tvplus-linear-5dc4fd45f6-ftks4.jpeg" />
     <rating>
       <value>G</value>
     </rating>
@@ -2190,20 +2151,28 @@
       <value>G</value>
     </rating>
   </programme>
- <programme channel="dc-CABC23000223U" start="20261203150000 +0000" stop="20261203160000 +0000">
-    <title>Weather AM</title>
-    <desc>Get your local forecast and weather headlines from right here in Canada, and around the globe.</desc>
-    <icon src="https://tvpnlogopus.samsungcloud.tv/platform/image/contents/vc/00/LINEAR/CA_USQT620324A_1617094425_0_20250703T184641377Z_57_imageprocessorclient-tvplus-linear-d7c8c765b-fzvr9.jpeg" />
+ <programme channel="dc-CA4600002Z5" start="20261203213000 +0000" stop="20261203220000 +0000">
+    <title>PEI Now</title>
+    <desc>News, investigations and community stories in PEI and beyond.</desc>
+    <icon src="https://tvpnlogopus.samsungcloud.tv/platform/image/contents/vc/00/LINEAR/CA_USQT620324A_554405903_0_20241217T114622203Z_40_imageprocessorclient-tvplus-linear-5dc4fd45f6-fqr4t.jpeg" />
     <rating>
-      <value>TV-PG</value>
+      <value>G</value>
     </rating>
   </programme>
- <programme channel="dc-CABC23000223U" start="20261203160000 +0000" stop="20261203170000 +0000">
-    <title>Weather AM</title>
-    <desc>Get your local forecast and weather headlines from right here in Canada, and around the globe.</desc>
-    <icon src="https://tvpnlogopus.samsungcloud.tv/platform/image/contents/vc/00/LINEAR/CA_USQT620324A_1617094425_0_20250703T184641377Z_57_imageprocessorclient-tvplus-linear-d7c8c765b-fzvr9.jpeg" />
+ <programme channel="dc-CA4600002Z5" start="20261203220000 +0000" stop="20261203230000 +0000">
+    <title>CBC News: Compass</title>
+    <desc>The PEI news team brings Islanders a complete package of local news and weather each weeknight.</desc>
+    <icon src="https://tvpnlogopus.samsungcloud.tv/platform/image/contents/vc/00/LINEAR/CA_USQT620324A_554405902_0_20241217T114622203Z_87_imageprocessorclient-tvplus-linear-5dc4fd45f6-fqr4t.jpeg" />
     <rating>
-      <value>TV-PG</value>
+      <value>G</value>
+    </rating>
+  </programme>
+ <programme channel="dc-CA4600002Z5" start="20261203230000 +0000" stop="20261204000000 +0000">
+    <title>CBC News: Compass</title>
+    <desc>The PEI news team brings Islanders a complete package of local news and weather each weeknight.</desc>
+    <icon src="https://tvpnlogopus.samsungcloud.tv/platform/image/contents/vc/00/LINEAR/CA_USQT620324A_554405902_0_20241217T114622203Z_87_imageprocessorclient-tvplus-linear-5dc4fd45f6-fqr4t.jpeg" />
+    <rating>
+      <value>G</value>
     </rating>
   </programme>
  <programme channel="dc-CABC23000223U" start="20261203170000 +0000" stop="20261203180000 +0000">
@@ -2254,12 +2223,20 @@
       <value>TV-PG</value>
     </rating>
   </programme>
- <programme channel="dc-CAAJ2700014EE" start="20261203140733 +0000" stop="20261203162704 +0000">
-    <title>Arlington Road [Broadcast Edit]</title>
-    <desc>Widowed when his FBI agent wife is killed by an extremist group, college professor Michael Faraday (Jeff Bridges) becomes obsessed with the culture of these groups -- especially when his new all-American neighbors, Oliver (Tim Robbins) and Cheryl Lang (Joan Cusack), start acting suspiciously. With each twist, the mystery deepens and questions loom whether Faraday is consumed by fear and driven by paranoia, or whether a lethal conspiracy has been born on Arlington Road.</desc>
-    <icon src="https://tvpnlogopus.samsungcloud.tv/platform/image/contents/vc/00/LINEAR/CA_USQT620324A_3810518488_2_20261124T013614913Z_73_imageprocessorclient-tvplus-linear-6b56cc9f55-25wbc.jpeg" />
+ <programme channel="dc-CABC23000223U" start="20261203220000 +0000" stop="20261203230000 +0000">
+    <title>Your Weather Today</title>
+    <desc>National and local forecast details for across the country</desc>
+    <icon src="https://tvpnlogopus.samsungcloud.tv/platform/image/contents/vc/00/LINEAR/CA_USQT620324A_1176632344_0_20250417T122612093Z_52_imageprocessorclient-tvplus-linear-b76dd9bbb-28957.jpeg" />
     <rating>
-      <value>PG-13</value>
+      <value>TV-PG</value>
+    </rating>
+  </programme>
+ <programme channel="dc-CABC23000223U" start="20261203230000 +0000" stop="20261204000000 +0000">
+    <title>Your Weather Today</title>
+    <desc>National and local forecast details for across the country</desc>
+    <icon src="https://tvpnlogopus.samsungcloud.tv/platform/image/contents/vc/00/LINEAR/CA_USQT620324A_1176632344_0_20250417T122612093Z_52_imageprocessorclient-tvplus-linear-b76dd9bbb-28957.jpeg" />
+    <rating>
+      <value>TV-PG</value>
     </rating>
   </programme>
  <programme channel="dc-CAAJ2700014EE" start="20261203162704 +0000" stop="20261203180949 +0000">
@@ -2286,40 +2263,13 @@
       <value>NA</value>
     </rating>
   </programme>
- <programme channel="dc-CAAJ27000159K" start="20261203150309 +0000" stop="20261203153511 +0000">
-    <title>The Rifleman</title>
-    <sub-title>Death Trap</sub-title>
-    <desc>Lucas recognizes Dr. Battle as an ex-gunslinger with whom he once fought. He helps with a dying man, but Lucas and the doctor have unresolved anger.</desc>
-    <icon src="https://tvpnlogopus.samsungcloud.tv/platform/image/contents/vc/00/LINEAR/CA_USQT620324A_2618036190_44_20260304T064153364Z_63_imageprocessorclient-tvplus-linear-584c967455-z2fx8.jpeg" />
+ <programme channel="dc-CAAJ2700014EE" start="20261203220532 +0000" stop="20261204000714 +0000">
+    <title>Eye See You</title>
+    <desc>Recovering from the psychological effects of witnessing a brutal crime, FBI Agent Jake Malloy (Sylvester Stallone) checks into a rehabilitation clinic for law enforcement officers in the remote wilderness of Wyoming during the dead of winter. He soon finds himself helping other patients as a serial killer begins killing them one by one.</desc>
+    <icon src="https://tvpnlogopus.samsungcloud.tv/platform/image/contents/vc/00/LINEAR/CA_USQT620324A_3811770774_5_20261124T080813591Z_39_imageprocessorclient-tvplus-linear-6b56cc9f55-ns22h.jpeg" />
+    <episode-num system="onscreen">S02E02</episode-num>
     <rating>
-      <value>PG</value>
-    </rating>
-  </programme>
- <programme channel="dc-CAAJ27000159K" start="20261203153511 +0000" stop="20261203160716 +0000">
-    <title>The Rifleman</title>
-    <sub-title>The Queue</sub-title>
-    <desc>A Chinese man and his son fight prejudice as they try to open a laundry in North Fork.</desc>
-    <icon src="https://tvpnlogopus.samsungcloud.tv/platform/image/contents/vc/00/LINEAR/CA_USQT620324A_2618064234_8_20260304T064142991Z_124_imageprocessorclient-tvplus-linear-584c967455-l8ntt.jpeg" />
-    <rating>
-      <value>PG</value>
-    </rating>
-  </programme>
- <programme channel="dc-CAAJ27000159K" start="20261203160716 +0000" stop="20261203163923 +0000">
-    <title>The Rifleman</title>
-    <sub-title>The Vaqueros</sub-title>
-    <desc>While Lucas and Mark are traveling across the Mexican desert they encounter a trio of Mexican bandits who demand payment to cross "their" desert.</desc>
-    <icon src="https://tvpnlogopus.samsungcloud.tv/platform/image/contents/vc/00/LINEAR/CA_USQT620324A_2618006396_97_20260304T064208395Z_77_imageprocessorclient-tvplus-linear-584c967455-mncfr.jpeg" />
-    <rating>
-      <value>PG</value>
-    </rating>
-  </programme>
- <programme channel="dc-CAAJ27000159K" start="20261203163923 +0000" stop="20261203171141 +0000">
-    <title>The Rifleman</title>
-    <sub-title>First Wages</sub-title>
-    <desc>Mark takes a job as a stable boy against his father's wishes.</desc>
-    <icon src="https://tvpnlogopus.samsungcloud.tv/platform/image/contents/vc/00/LINEAR/CA_USQT620324A_2618064152_63_20260304T064157026Z_95_imageprocessorclient-tvplus-linear-584c967455-nhhtv.jpeg" />
-    <rating>
-      <value>PG</value>
+      <value>R</value>
     </rating>
   </programme>
  <programme channel="dc-CAAJ27000159K" start="20261203171141 +0000" stop="20261203174359 +0000">
@@ -2394,40 +2344,40 @@
       <value>PG</value>
     </rating>
   </programme>
- <programme channel="dc-CA2900008Y0" start="20261203151152 +0000" stop="20261203154206 +0000">
-    <title>Death Valley Days</title>
-    <sub-title>Rx Slow Death</sub-title>
-    <desc>Justin Gates must save a boy deathly ill after swallowing a concoction offered by a medicine man.</desc>
-    <icon src="https://tvpnlogopus.samsungcloud.tv/platform/image/contents/vc/00/LINEAR/CA_USQT620324A_552807079_0_20241212T002810969Z_37_imageprocessorclient-tvplus-linear-5dc4fd45f6-qtwlw.jpeg" />
+ <programme channel="dc-CAAJ27000159K" start="20261203212945 +0000" stop="20261203220202 +0000">
+    <title>The Rifleman</title>
+    <sub-title>Long Gun From Tucson</sub-title>
+    <desc>Lucas tries to stop embittered John Holliver from venting his wrath on the people who expelled him from town years before.</desc>
+    <icon src="https://tvpnlogopus.samsungcloud.tv/platform/image/contents/vc/00/LINEAR/CA_USQT620324A_2618006014_24_20260304T064147121Z_18_imageprocessorclient-tvplus-linear-584c967455-nhmbd.jpeg" />
     <rating>
-      <value>TV-PG</value>
+      <value>PG</value>
     </rating>
   </programme>
- <programme channel="dc-CA2900008Y0" start="20261203154206 +0000" stop="20261203161221 +0000">
-    <title>Death Valley Days</title>
-    <sub-title>Half a Loaf</sub-title>
-    <desc>Two brothers agree to share any fortune. One digs for gold while the other raises the family horse.</desc>
-    <icon src="https://tvpnlogopus.samsungcloud.tv/platform/image/contents/vc/00/LINEAR/CA_USQT620324A_552807079_0_20241212T002810969Z_37_imageprocessorclient-tvplus-linear-5dc4fd45f6-qtwlw.jpeg" />
+ <programme channel="dc-CAAJ27000159K" start="20261203220202 +0000" stop="20261203223412 +0000">
+    <title>The Rifleman</title>
+    <sub-title>The High Country</sub-title>
+    <desc>Lucas becomes the target of a vengeful mountaineer after he is responsible for a young mountain boy's death.</desc>
+    <icon src="https://tvpnlogopus.samsungcloud.tv/platform/image/contents/vc/00/LINEAR/CA_USQT620324A_2618006010_49_20260304T064154218Z_108_imageprocessorclient-tvplus-linear-584c967455-9zm4d.jpeg" />
     <rating>
-      <value>TV-PG</value>
+      <value>PG</value>
     </rating>
   </programme>
- <programme channel="dc-CA2900008Y0" start="20261203161221 +0000" stop="20261203164231 +0000">
-    <title>Death Valley Days</title>
-    <sub-title>Valley of Danger</sub-title>
-    <desc>The owners of a trading post shelter a wounded man, unaware he is plotting with Natives to steal their gold.</desc>
-    <icon src="https://tvpnlogopus.samsungcloud.tv/platform/image/contents/vc/00/LINEAR/CA_USQT620324A_552807079_0_20241212T002810969Z_37_imageprocessorclient-tvplus-linear-5dc4fd45f6-qtwlw.jpeg" />
+ <programme channel="dc-CAAJ27000159K" start="20261203223412 +0000" stop="20261203230632 +0000">
+    <title>The Rifleman</title>
+    <sub-title>A Friend in Need</sub-title>
+    <desc>When Mark is kidnapped and held for ransom, he finds himself an unwilling companion of gunman Carl Avery.</desc>
+    <icon src="https://tvpnlogopus.samsungcloud.tv/platform/image/contents/vc/00/LINEAR/CA_USQT620324A_2618006013_74_20260304T064159956Z_55_imageprocessorclient-tvplus-linear-584c967455-p84b2.jpeg" />
     <rating>
-      <value>TV-PG</value>
+      <value>PG</value>
     </rating>
   </programme>
- <programme channel="dc-CA2900008Y0" start="20261203164231 +0000" stop="20261203171251 +0000">
-    <title>Death Valley Days</title>
-    <sub-title>Forty Steps to Glory</sub-title>
-    <desc>Buff McCloud runs a Nevada town with an iron fist until a stranger arrives.</desc>
-    <icon src="https://tvpnlogopus.samsungcloud.tv/platform/image/contents/vc/00/LINEAR/CA_USQT620324A_552807079_0_20241212T002810969Z_37_imageprocessorclient-tvplus-linear-5dc4fd45f6-qtwlw.jpeg" />
+ <programme channel="dc-CAAJ27000159K" start="20261203230632 +0000" stop="20261203233845 +0000">
+    <title>The Rifleman</title>
+    <sub-title>Skull</sub-title>
+    <desc>Lucas seeks an escape when he's captured by outlaws while seeking help for an injured Mark.</desc>
+    <icon src="https://tvpnlogopus.samsungcloud.tv/platform/image/contents/vc/00/LINEAR/CA_USQT620324A_2618006098_17_20260304T064145600Z_105_imageprocessorclient-tvplus-linear-584c967455-8jhvt.jpeg" />
     <rating>
-      <value>TV-PG</value>
+      <value>PG</value>
     </rating>
   </programme>
  <programme channel="dc-CA2900008Y0" start="20261203171251 +0000" stop="20261203174303 +0000">
@@ -2511,31 +2461,40 @@
       <value>TV-PG</value>
     </rating>
   </programme>
- <programme channel="dc-CABC2300007YT" start="20261203150000 +0000" stop="20261203152800 +0000">
-    <title>Wild West Chronicles</title>
-    <sub-title>The Legend of the Blue-Eyed Apache</sub-title>
-    <desc>Eleven-year-old Herman Lehmann's life as he knows it changes forever when Apache braves kidnap him.</desc>
-    <icon src="https://tvpnlogopus.samsungcloud.tv/platform/image/contents/vc/00/LINEAR/CA_USQT620324A_3419238597_0_20260902T172249242Z_23_imageprocessorclient-tvplus-linear-6b56cc9f55-wrt8j.jpeg" />
+ <programme channel="dc-CA2900008Y0" start="20261203214453 +0000" stop="20261203221508 +0000">
+    <title>Death Valley Days</title>
+    <sub-title>The Little Trooper</sub-title>
+    <desc>A notorious Apache is in the area and a local captain's son is missing.</desc>
+    <icon src="https://tvpnlogopus.samsungcloud.tv/platform/image/contents/vc/00/LINEAR/CA_USQT620324A_552807079_0_20241212T002810969Z_37_imageprocessorclient-tvplus-linear-5dc4fd45f6-qtwlw.jpeg" />
     <rating>
-      <value>CAN_ENG_PG</value>
+      <value>TV-PG</value>
     </rating>
   </programme>
- <programme channel="dc-CABC2300007YT" start="20261203152800 +0000" stop="20261203160000 +0000">
-    <title>Wild West Chronicles</title>
-    <sub-title>The Real Lone Star Ranger</sub-title>
-    <desc>A young Texas ranger teams up with reclusive rancher John Hughes in pursuit of a killer.</desc>
-    <icon src="https://tvpnlogopus.samsungcloud.tv/platform/image/contents/vc/00/LINEAR/CA_USQT620324A_3419238597_0_20260902T172249242Z_23_imageprocessorclient-tvplus-linear-6b56cc9f55-wrt8j.jpeg" />
+ <programme channel="dc-CA2900008Y0" start="20261203221508 +0000" stop="20261203224519 +0000">
+    <title>Death Valley Days</title>
+    <sub-title>Ten Feet of Nothing</sub-title>
+    <desc>On one drunken evening, a miner gives a pretty saloon singer half-interest in his apparently worthless claim.</desc>
+    <icon src="https://tvpnlogopus.samsungcloud.tv/platform/image/contents/vc/00/LINEAR/CA_USQT620324A_552807079_0_20241212T002810969Z_37_imageprocessorclient-tvplus-linear-5dc4fd45f6-qtwlw.jpeg" />
     <rating>
-      <value>CAN_ENG_PG</value>
+      <value>TV-PG</value>
     </rating>
   </programme>
- <programme channel="dc-CABC2300007YT" start="20261203160000 +0000" stop="20261203170000 +0000">
-    <title>Into the Wild Frontier</title>
-    <sub-title>Tom Fitzpatrick: Trapper, Trader, Legend</sub-title>
-    <desc>A wrong turn in the mountains starts fur trader Tom Fitzpatrick on an epic journey of survival.</desc>
-    <icon src="https://tvpnlogopus.samsungcloud.tv/platform/image/contents/vc/00/LINEAR/CA_USQT620324A_3419252717_0_20260902T172249439Z_110_imageprocessorclient-tvplus-linear-6b56cc9f55-wrt8j.jpeg" />
+ <programme channel="dc-CA2900008Y0" start="20261203224519 +0000" stop="20261203231530 +0000">
+    <title>Death Valley Days</title>
+    <sub-title>Lady of the Press</sub-title>
+    <desc>A female journalist reports on a corrupt politician.</desc>
+    <icon src="https://tvpnlogopus.samsungcloud.tv/platform/image/contents/vc/00/LINEAR/CA_USQT620324A_552807079_0_20241212T002810969Z_37_imageprocessorclient-tvplus-linear-5dc4fd45f6-qtwlw.jpeg" />
     <rating>
-      <value>CAN_ENG_PG</value>
+      <value>TV-PG</value>
+    </rating>
+  </programme>
+ <programme channel="dc-CA2900008Y0" start="20261203231530 +0000" stop="20261203234540 +0000">
+    <title>Death Valley Days</title>
+    <sub-title>The Reluctant Gun</sub-title>
+    <desc>Famed lawyer Temple Houston is asked to take Billy's case after an alleged murder, but must work a miracle.</desc>
+    <icon src="https://tvpnlogopus.samsungcloud.tv/platform/image/contents/vc/00/LINEAR/CA_USQT620324A_552807079_0_20241212T002810969Z_37_imageprocessorclient-tvplus-linear-5dc4fd45f6-qtwlw.jpeg" />
+    <rating>
+      <value>TV-PG</value>
     </rating>
   </programme>
  <programme channel="dc-CABC2300007YT" start="20261203170000 +0000" stop="20261203180000 +0000">
@@ -2592,31 +2551,31 @@
       <value>CAN_ENG_PG</value>
     </rating>
   </programme>
- <programme channel="dc-CAAJ2700008QA" start="20261203151320 +0000" stop="20261203154447 +0000">
-    <title>The Beverly Hillbillies</title>
-    <sub-title>Jed Throws a Wingding</sub-title>
-    <desc>Two of Cousin Pearl's most ardent former suitors come to visit her in Beverly Hills  Jed doesn't know what to suggest.</desc>
-    <icon src="https://tvpnlogopus.samsungcloud.tv/platform/image/contents/vc/00/LINEAR/CA_USQT620324A_3780254941_5_20261117T184150775Z_116_imageprocessorclient-tvplus-linear-6b56cc9f55-2bbkr.jpeg" />
+ <programme channel="dc-CABC2300007YT" start="20261203212800 +0000" stop="20261203220000 +0000">
+    <title>Wild West Chronicles</title>
+    <sub-title>Black Bart's Revenge</sub-title>
+    <desc>Wells Fargo detectives hunt down the infamous stagecoach bandit Black Bart, the Poet Highwayman.</desc>
+    <icon src="https://tvpnlogopus.samsungcloud.tv/platform/image/contents/vc/00/LINEAR/CA_USQT620324A_3419238597_0_20260902T172249242Z_23_imageprocessorclient-tvplus-linear-6b56cc9f55-wrt8j.jpeg" />
     <rating>
-      <value>G</value>
+      <value>CAN_ENG_PG</value>
     </rating>
   </programme>
- <programme channel="dc-CAAJ2700008QA" start="20261203154447 +0000" stop="20261203161622 +0000">
-    <title>The Beverly Hillbillies</title>
-    <sub-title>Jed Plays Solomon</sub-title>
-    <desc>Granny's plan to stop Pearl's yodeling backfires when the police she called find her illegal still.</desc>
-    <icon src="https://tvpnlogopus.samsungcloud.tv/platform/image/contents/vc/00/LINEAR/CA_USQT620324A_3780274624_9_20261117T184153621Z_15_imageprocessorclient-tvplus-linear-6b56cc9f55-cvmx2.jpeg" />
+ <programme channel="dc-CABC2300007YT" start="20261203220000 +0000" stop="20261203230000 +0000">
+    <title>Into the Wild Frontier</title>
+    <sub-title>Joe Meek: Cunning Captive</sub-title>
+    <desc>Greenhorn Joe Meek learns to survive the mountains and outwit the Crow who take him captive.</desc>
+    <icon src="https://tvpnlogopus.samsungcloud.tv/platform/image/contents/vc/00/LINEAR/CA_USQT620324A_3419252717_0_20260902T172249439Z_110_imageprocessorclient-tvplus-linear-6b56cc9f55-wrt8j.jpeg" />
     <rating>
-      <value>G</value>
+      <value>CAN_ENG_PG</value>
     </rating>
   </programme>
- <programme channel="dc-CAAJ2700008QA" start="20261203161622 +0000" stop="20261203165000 +0000">
-    <title>The Beverly Hillbillies</title>
-    <sub-title>Duke Steals a Wife</sub-title>
-    <desc>Jed's bloodhound Duke takes on the role of matchmaker for his master and a glamorous woman from France.</desc>
-    <icon src="https://tvpnlogopus.samsungcloud.tv/platform/image/contents/vc/00/LINEAR/CA_USQT620324A_3780274533_0_20261117T184153109Z_1_imageprocessorclient-tvplus-linear-6b56cc9f55-7fbs8.jpeg" />
+ <programme channel="dc-CABC2300007YT" start="20261203230000 +0000" stop="20261204000000 +0000">
+    <title>The Cowboy Way: Alabama</title>
+    <sub-title>Obstacle Horse, of Course of Course</sub-title>
+    <desc>The cowboys and their families help Booger prepare for the Road to the Horse competition.</desc>
+    <icon src="https://tvpnlogopus.samsungcloud.tv/platform/image/contents/vc/00/LINEAR/CA_USQT620324A_3419238595_0_20260902T172248808Z_89_imageprocessorclient-tvplus-linear-6b56cc9f55-wrt8j.jpeg" />
     <rating>
-      <value>G</value>
+      <value>CAN_ENG_G</value>
     </rating>
   </programme>
  <programme channel="dc-CAAJ2700008QA" start="20261203165000 +0000" stop="20261203174950 +0000">
@@ -2664,22 +2623,22 @@
       <value>G</value>
     </rating>
   </programme>
- <programme channel="dc-CABD1200002T9" start="20261203151959 +0000" stop="20261203161159 +0000">
-    <title>Let Frankie Cook</title>
-    <sub-title>The Wonderful World of Pizza</sub-title>
-    <desc>Frankie makes pizza magic with two doughs, from Grilled Pizza to Grandma slices to honey-drizzled dessert.</desc>
-    <icon src="https://tvpnlogopus.samsungcloud.tv/platform/image/contents/vc/00/LINEAR/CA_USQT620324A_3587252575_0_20261008T110550431Z_62_imageprocessorclient-tvplus-linear-6b56cc9f55-tqrh6.jpeg" />
+ <programme channel="dc-CAAJ2700008QA" start="20261203215539 +0000" stop="20261203225500 +0000">
+    <title>Bonanza</title>
+    <sub-title>Feet of Clay</sub-title>
+    <desc>The Cartwrights begin to take care of a boy at the Ponderosa. When the boy arrives at the ranch, he does not know that his father is in prison.</desc>
+    <icon src="https://tvpnlogopus.samsungcloud.tv/platform/image/contents/vc/00/LINEAR/CA_USQT620324A_3780275935_8_20261117T184155189Z_48_imageprocessorclient-tvplus-linear-6b56cc9f55-t79l9.jpeg" />
     <rating>
-      <value>NA</value>
+      <value>G</value>
     </rating>
   </programme>
- <programme channel="dc-CABD1200002T9" start="20261203161159 +0000" stop="20261203170359 +0000">
-    <title>Let Frankie Cook</title>
-    <sub-title>Pancake Stacks and Snacks for Two</sub-title>
-    <desc>Frankie makes breakfast for dinner with Banana Pancakes, Eggs Benny, Home Fries, Scrapple, and a boozy shake.</desc>
-    <icon src="https://tvpnlogopus.samsungcloud.tv/platform/image/contents/vc/00/LINEAR/CA_USQT620324A_3587252575_0_20261008T110550431Z_62_imageprocessorclient-tvplus-linear-6b56cc9f55-tqrh6.jpeg" />
+ <programme channel="dc-CAAJ2700008QA" start="20261203225500 +0000" stop="20261203232423 +0000">
+    <title>The Beverly Hillbillies</title>
+    <sub-title>Home for Christmas</sub-title>
+    <desc>The Clampetts take their first plane ride for a Christmas visit back home with Cousin Pearl.</desc>
+    <icon src="https://tvpnlogopus.samsungcloud.tv/platform/image/contents/vc/00/LINEAR/CA_USQT620324A_2618036255_53_20260304T064155743Z_93_imageprocessorclient-tvplus-linear-584c967455-mncfr.jpeg" />
     <rating>
-      <value>NA</value>
+      <value>G</value>
     </rating>
   </programme>
  <programme channel="dc-CABD1200002T9" start="20261203170359 +0000" stop="20261203175559 +0000">
@@ -2763,12 +2722,49 @@
       <value>NA</value>
     </rating>
   </programme>
- <programme channel="dc-CA1400001PI" start="20261203134054 +0000" stop="20261203171054 +0000">
-    <title>10/25/87: Twins clinch first World Series title</title>
-    <desc>Twins clinch their first World Series title, after key pitching from Frank Viola.</desc>
-    <icon src="https://tvpnlogopus.samsungcloud.tv/platform/image/contents/vc/00/LINEAR/CA_USQT620324A_691036895_0_20250114T032026047Z_105_imageprocessorclient-tvplus-linear-5dc4fd45f6-k22rj.jpeg" />
+ <programme channel="dc-CABD1200002T9" start="20261203212359 +0000" stop="20261203214959 +0000">
+    <title>All Up In My Grill</title>
+    <sub-title>Beer Brats &amp; BBQ Ribs</sub-title>
+    <desc>Chef Dale Talde grills up cheddar beer brats, BBQ lamb ribs, watermelon soju punch, &amp; warm crispy donuts.</desc>
+    <icon src="https://tvpnlogopus.samsungcloud.tv/platform/image/contents/vc/00/LINEAR/CA_USQT620324A_3587160122_0_20261008T110550431Z_1_imageprocessorclient-tvplus-linear-6b56cc9f55-tqrh6.jpeg" />
     <rating>
-      <value>TV-G</value>
+      <value>NA</value>
+    </rating>
+  </programme>
+ <programme channel="dc-CABD1200002T9" start="20261203214959 +0000" stop="20261203221559 +0000">
+    <title>All Up In My Grill</title>
+    <sub-title>Bougie Badass Burgers</sub-title>
+    <desc>Chef Dale Talde goes big with a dry-aged beef burger, a pork patty melt, &amp; a crunchy mushroom tortilla burger.</desc>
+    <icon src="https://tvpnlogopus.samsungcloud.tv/platform/image/contents/vc/00/LINEAR/CA_USQT620324A_3587160122_0_20261008T110550431Z_1_imageprocessorclient-tvplus-linear-6b56cc9f55-tqrh6.jpeg" />
+    <rating>
+      <value>NA</value>
+    </rating>
+  </programme>
+ <programme channel="dc-CABD1200002T9" start="20261203221559 +0000" stop="20261203224159 +0000">
+    <title>Worth the Hype</title>
+    <sub-title>Smash Burgers &amp; A Slice in Los Angeles</sub-title>
+    <desc>Frankie tries the best bites in LA: a classic Mexican place, a donut spot, pizza to-go, &amp; a fab burger joint.</desc>
+    <icon src="https://tvpnlogopus.samsungcloud.tv/platform/image/contents/vc/00/LINEAR/CA_USQT620324A_3587160127_0_20261008T110551018Z_66_imageprocessorclient-tvplus-linear-6b56cc9f55-tqrh6.jpeg" />
+    <rating>
+      <value>NA</value>
+    </rating>
+  </programme>
+ <programme channel="dc-CABD1200002T9" start="20261203224159 +0000" stop="20261203230759 +0000">
+    <title>Worth the Hype</title>
+    <sub-title>Tacos, Brats, &amp; Biscuits in Austin</sub-title>
+    <desc>Frankie goes to Austin for breakfast tacos, sizzlin' sausage, loaded biscuits, and decadent dessert pancakes.</desc>
+    <icon src="https://tvpnlogopus.samsungcloud.tv/platform/image/contents/vc/00/LINEAR/CA_USQT620324A_3587160127_0_20261008T110551018Z_66_imageprocessorclient-tvplus-linear-6b56cc9f55-tqrh6.jpeg" />
+    <rating>
+      <value>NA</value>
+    </rating>
+  </programme>
+ <programme channel="dc-CABD1200002T9" start="20261203230759 +0000" stop="20261203233359 +0000">
+    <title>Worth the Hype</title>
+    <sub-title>Brooklyn's Best Pizza Tour</sub-title>
+    <desc>Frankie tries the best Brooklyn pizza from Neo-Neapolitan to coal oven pies, new toppings, &amp; Italian classics.</desc>
+    <icon src="https://tvpnlogopus.samsungcloud.tv/platform/image/contents/vc/00/LINEAR/CA_USQT620324A_3587160127_0_20261008T110551018Z_66_imageprocessorclient-tvplus-linear-6b56cc9f55-tqrh6.jpeg" />
+    <rating>
+      <value>NA</value>
     </rating>
   </programme>
  <programme channel="dc-CA1400001PI" start="20261203171054 +0000" stop="20261203175054 +0000">
@@ -2819,28 +2815,20 @@
       <value>TV-G</value>
     </rating>
   </programme>
- <programme channel="dc-CA1400003R3" start="20261203145940 +0000" stop="20261203155752 +0000">
-    <title>DGPT Best of Disc Golf</title>
-    <desc>Think you know golf? Wait until you see Disc Golf! These competitors combine precision with high-flying action.</desc>
-    <icon src="https://tvpnlogopus.samsungcloud.tv/platform/image/contents/vc/00/LINEAR/CA_USQT620324A_3559878312_1_20261002T165300564Z_65_imageprocessorclient-tvplus-linear-6b56cc9f55-tqrh6.jpeg" />
+ <programme channel="dc-CA1400001PI" start="20261203214054 +0000" stop="20261203223554 +0000">
+    <title>1956 WS Film: NYY vs. BKN</title>
+    <desc>Watch the biggest moments from the 1956 World Series and the Yankees' 4-3 win over the Dodgers.</desc>
+    <icon src="https://tvpnlogopus.samsungcloud.tv/platform/image/contents/vc/00/LINEAR/CA_USQT620324A_691062472_0_20250114T032026048Z_45_imageprocessorclient-tvplus-linear-5dc4fd45f6-k22rj.jpeg" />
     <rating>
-      <value>NA</value>
+      <value>TV-G</value>
     </rating>
   </programme>
- <programme channel="dc-CA1400003R3" start="20261203155752 +0000" stop="20261203162757 +0000">
-    <title>American E-Kart Championship: Anyone's Race</title>
-    <desc>"American E-kart Championship: Anyone's Race" is a 30 minute documentary about the AEKC and indoor electric kart racing.</desc>
-    <icon src="https://tvpnlogopus.samsungcloud.tv/platform/image/contents/vc/00/LINEAR/CA_USQT620324A_3522307486_3_20260924T190759820Z_20_imageprocessorclient-tvplus-linear-6b56cc9f55-6s7bl.jpeg" />
+ <programme channel="dc-CA1400001PI" start="20261203223554 +0000" stop="20261203232554 +0000">
+    <title>1957 WS Film: Yankees-Braves</title>
+    <desc>Watch the biggest moments from the 1957 World Series and the Braves' 4-3 win over the Yankees.</desc>
+    <icon src="https://tvpnlogopus.samsungcloud.tv/platform/image/contents/vc/00/LINEAR/CA_USQT620324A_691062472_0_20250114T032026048Z_45_imageprocessorclient-tvplus-linear-5dc4fd45f6-k22rj.jpeg" />
     <rating>
-      <value>NA</value>
-    </rating>
-  </programme>
- <programme channel="dc-CA1400003R3" start="20261203162757 +0000" stop="20261203165456 +0000">
-    <title>eSkootr</title>
-    <desc>30 racers compete on eSkootrs going as fast as 100 kilometers per hour, though only one champion will be crowned...</desc>
-    <icon src="https://tvpnlogopus.samsungcloud.tv/platform/image/contents/vc/00/LINEAR/CA_USQT620324A_3699292827_0_20261101T012849678Z_68_imageprocessorclient-tvplus-linear-6b56cc9f55-9cclz.jpeg" />
-    <rating>
-      <value>NA</value>
+      <value>TV-G</value>
     </rating>
   </programme>
  <programme channel="dc-CA1400003R3" start="20261203165456 +0000" stop="20261203175419 +0000">
@@ -2899,12 +2887,20 @@
       <value>NA</value>
     </rating>
   </programme>
- <programme channel="dc-CABD1200008JG" start="20261203134755 +0000" stop="20261203153850 +0000">
-    <title>Denmark v Spain | Round of 16 | 1986 FIFA World Cup Mexico™ | Full Match Replay</title>
-    <desc>Watch the full match replay between Denmark and Spain played at Estadio Corregidora, Queretaro.</desc>
-    <icon src="https://tvpnlogopus.samsungcloud.tv/platform/image/contents/vc/00/LINEAR/CA_USQT620324A_3569971325_0_20261004T191438792Z_94_imageprocessorclient-tvplus-linear-6b56cc9f55-mx4zz.jpeg" />
+ <programme channel="dc-CA1400003R3" start="20261203221036 +0000" stop="20261203223843 +0000">
+    <title>2019 Las Vegas Highland Games</title>
+    <desc>Athletes compete in history Scottish events such as Caber toss, hammer throw, and stone lift.</desc>
+    <icon src="https://tvpnlogopus.samsungcloud.tv/platform/image/contents/vc/00/LINEAR/CA_USQT620324A_3522389034_5_20260924T190800080Z_119_imageprocessorclient-tvplus-linear-6b56cc9f55-t5gd9.jpeg" />
     <rating>
-      <value>TV-G</value>
+      <value>NA</value>
+    </rating>
+  </programme>
+ <programme channel="dc-CA1400003R3" start="20261203223843 +0000" stop="20261203233542 +0000">
+    <title>Disc Golf Pro Tour Championship</title>
+    <desc>Watch the 2022 Disc Golf Tour Championship to see who will be the winner!</desc>
+    <icon src="https://tvpnlogopus.samsungcloud.tv/platform/image/contents/vc/00/LINEAR/CA_USQT620324A_3522441990_1_20260924T190800070Z_66_imageprocessorclient-tvplus-linear-6b56cc9f55-vfpsd.jpeg" />
+    <rating>
+      <value>NA</value>
     </rating>
   </programme>
  <programme channel="dc-CABD1200008JG" start="20261203153850 +0000" stop="20261203172740 +0000">
@@ -2939,57 +2935,12 @@
       <value>TV-G</value>
     </rating>
   </programme>
- <programme channel="dc-CABD1200013IH" start="20261203150000 +0000" stop="20261203170000 +0000">
-    <title>World Poker Tour</title>
-    <sub-title>Mirage – 2nd Quarter</sub-title>
-    <desc>THE PPT IS THE FIRST LEAGUE OF ITS KIND AND THE TOUGHEST FIELD IN THE HISTORY OF POKER. THE STAKES ARE HIGH… 2.5 MILLION DOLLARS AND THE TITLE OF “THE BEST OF THE BEST”.</desc>
-    <icon src="https://tvpnlogopus.samsungcloud.tv/platform/image/contents/vc/00/LINEAR/CA_USQT620324A_2744735380_0_20260403T150738252Z_1_imageprocessorclient-tvplus-linear-796646965d-v2sx8.png" />
+ <programme channel="dc-CABD1200008JG" start="20261203230132 +0000" stop="20261204004848 +0000">
+    <title>Italy v Argentina | Group A | 1986 FIFA World Cup Mexico™ | Full Match Replay</title>
+    <desc>Watch the full match replay between Italy and Argentina at Estadio Cuauhtemoc, Puebla.</desc>
+    <icon src="https://tvpnlogopus.samsungcloud.tv/platform/image/contents/vc/00/LINEAR/CA_USQT620324A_3622201474_0_20261015T190555024Z_49_imageprocessorclient-tvplus-linear-6b56cc9f55-b6b8l.jpeg" />
     <rating>
-      <value>TV-14</value>
-    </rating>
-  </programme>
- <programme channel="dc-CABD1200013IH" start="20261203170000 +0000" stop="20261203190000 +0000">
-    <title>World Poker Tour</title>
-    <sub-title>Mirage – 3rd Quarter</sub-title>
-    <desc>THE PPT IS THE FIRST LEAGUE OF ITS KIND AND THE TOUGHEST FIELD IN THE HISTORY OF POKER. THE STAKES ARE HIGH… 2.5 MILLION DOLLARS AND THE TITLE OF “THE BEST OF THE BEST”.</desc>
-    <icon src="https://tvpnlogopus.samsungcloud.tv/platform/image/contents/vc/00/LINEAR/CA_USQT620324A_2744735380_0_20260403T150738252Z_1_imageprocessorclient-tvplus-linear-796646965d-v2sx8.png" />
-    <rating>
-      <value>TV-14</value>
-    </rating>
-  </programme>
- <programme channel="dc-CABD1200013IH" start="20261203190000 +0000" stop="20261203210000 +0000">
-    <title>World Poker Tour</title>
-    <sub-title>WPT Championship at Bellagio 2003</sub-title>
-    <desc>The World Poker Tour Championship has finally arrived.</desc>
-    <icon src="https://tvpnlogopus.samsungcloud.tv/platform/image/contents/vc/00/LINEAR/CA_USQT620324A_2744735380_0_20260403T150738252Z_1_imageprocessorclient-tvplus-linear-796646965d-v2sx8.png" />
-    <rating>
-      <value>TV-14</value>
-    </rating>
-  </programme>
- <programme channel="dc-CABD1200013IH" start="20261203210000 +0000" stop="20261203230000 +0000">
-    <title>World Poker Tour</title>
-    <sub-title>Road to Championship</sub-title>
-    <desc>The World Poker Tour travels across the globe to crown new champions.</desc>
-    <icon src="https://tvpnlogopus.samsungcloud.tv/platform/image/contents/vc/00/LINEAR/CA_USQT620324A_2744735380_0_20260403T150738252Z_1_imageprocessorclient-tvplus-linear-796646965d-v2sx8.png" />
-    <rating>
-      <value>TV-14</value>
-    </rating>
-  </programme>
- <programme channel="dc-CA700002VS" start="20261203150127 +0000" stop="20261203154311 +0000">
-    <title>SPEED</title>
-    <sub-title>Inside Kyle Larson's NASCAR Championship Season</sub-title>
-    <desc>NASCAR Cup Series Champion Kyle Larson joins SPEED to tell the story behind Hendrick Motorsports' turnaround.</desc>
-    <icon src="https://tvpnlogopus.samsungcloud.tv/platform/image/contents/vc/00/LINEAR/CA_USQT620324A_2590274613_0_20260225T144405333Z_74_imageprocessorclient-tvplus-linear-584c967455-6w4wn.jpeg" />
-    <rating>
-      <value>TV-PG</value>
-    </rating>
-  </programme>
- <programme channel="dc-CA700002VS" start="20261203154311 +0000" stop="20261203163839 +0000">
-    <title>The Madhouse: NASCAR's Return to Bowman Gray Stadium</title>
-    <desc>The NASCAR Cup Series returns to Bowman Gray Stadium for the first time since 1971</desc>
-    <icon src="https://tvpnlogopus.samsungcloud.tv/platform/image/contents/vc/00/LINEAR/CA_USQT620324A_2423642549_0_20260116T215938893Z_1_imageprocessorclient-tvplus-linear-584c967455-b7vn5.jpeg" />
-    <rating>
-      <value>TV-PG</value>
+      <value>TV-G</value>
     </rating>
   </programme>
  <programme channel="dc-CA700002VS" start="20261203163839 +0000" stop="20261203182215 +0000">
@@ -3016,33 +2967,6 @@
     <icon src="https://tvpnlogopus.samsungcloud.tv/platform/image/contents/vc/00/LINEAR/CA_USQT620324A_1373316903_0_20250522T213002389Z_109_imageprocessorclient-tvplus-linear-b76dd9bbb-kskgs.jpeg" />
     <rating>
       <value>TV-PG</value>
-    </rating>
-  </programme>
- <programme channel="dc-CABC2300015UM" start="20261203150015 +0000" stop="20261203153520 +0000">
-    <title>Bob Ross</title>
-    <sub-title>Daisy Delight</sub-title>
-    <desc>Bob Ross paints a majestic stand of evergreen trees overlooking tiny.</desc>
-    <icon src="https://tvpnlogopus.samsungcloud.tv/platform/image/contents/vc/00/LINEAR/CA_USQT620324A_1151744873_0_20250412T232357378Z_1_imageprocessorclient-tvplus-linear-b76dd9bbb-q7qks.jpeg" />
-    <rating>
-      <value>TV-G</value>
-    </rating>
-  </programme>
- <programme channel="dc-CABC2300015UM" start="20261203153520 +0000" stop="20261203161011 +0000">
-    <title>Bob Ross</title>
-    <sub-title>Hidden Stream</sub-title>
-    <desc>Find yourself in a place just like this on a warm summer day  Bob Ross creates clear sky and shade trees by.</desc>
-    <icon src="https://tvpnlogopus.samsungcloud.tv/platform/image/contents/vc/00/LINEAR/CA_USQT620324A_1151744873_0_20250412T232357378Z_1_imageprocessorclient-tvplus-linear-b76dd9bbb-q7qks.jpeg" />
-    <rating>
-      <value>TV-G</value>
-    </rating>
-  </programme>
- <programme channel="dc-CABC2300015UM" start="20261203161011 +0000" stop="20261203164514 +0000">
-    <title>Bob Ross</title>
-    <sub-title>Towering Glacier</sub-title>
-    <desc>An immense ice-draped mountain is Bob Ross main focus.</desc>
-    <icon src="https://tvpnlogopus.samsungcloud.tv/platform/image/contents/vc/00/LINEAR/CA_USQT620324A_1151744873_0_20250412T232357378Z_1_imageprocessorclient-tvplus-linear-b76dd9bbb-q7qks.jpeg" />
-    <rating>
-      <value>TV-G</value>
     </rating>
   </programme>
  <programme channel="dc-CABC2300015UM" start="20261203164514 +0000" stop="20261203172021 +0000">
@@ -3117,40 +3041,40 @@
       <value>TV-G</value>
     </rating>
   </programme>
- <programme channel="dc-CAAJ3400017AE" start="20261203150051 +0000" stop="20261203153157 +0000">
-    <title>World's Wildest City: Anchorage</title>
-    <sub-title>Moose Mayhem</sub-title>
-    <desc>Anchorage is home to over 2,000 moose! These notorious animals are running riot on highways and in yards.</desc>
-    <icon src="https://tvpnlogopus.samsungcloud.tv/platform/image/contents/vc/00/LINEAR/CA_USQT620324A_2126085164_0_20251107T003826500Z_113_imageprocessorclient-tvplus-linear-76c46fff7-xncc6.jpeg" />
+ <programme channel="dc-CABC2300015UM" start="20261203212521 +0000" stop="20261203220030 +0000">
+    <title>Bob Ross</title>
+    <sub-title>Mountain Rhapsody</sub-title>
+    <desc>Experience the blissful pleasure of the coldest season under a splendid pastel sky with Bob Ross.</desc>
+    <icon src="https://tvpnlogopus.samsungcloud.tv/platform/image/contents/vc/00/LINEAR/CA_USQT620324A_1151744873_0_20250412T232357378Z_1_imageprocessorclient-tvplus-linear-b76dd9bbb-q7qks.jpeg" />
     <rating>
-      <value>TV-14</value>
+      <value>TV-G</value>
     </rating>
   </programme>
- <programme channel="dc-CAAJ3400017AE" start="20261203153157 +0000" stop="20261203160103 +0000">
-    <title>World's Wildest City: Anchorage</title>
-    <sub-title>Baked Alaska</sub-title>
-    <desc>Anchorage bursts into summer life. Animals and plants this far north work fast to thrive in the short season.</desc>
-    <icon src="https://tvpnlogopus.samsungcloud.tv/platform/image/contents/vc/00/LINEAR/CA_USQT620324A_2125921517_1_20251107T003825981Z_116_imageprocessorclient-tvplus-linear-76c46fff7-n6tjg.jpeg" />
+ <programme channel="dc-CABC2300015UM" start="20261203220030 +0000" stop="20261203223526 +0000">
+    <title>Bob Ross</title>
+    <sub-title>Wilderness Cabin</sub-title>
+    <desc>Paint along with Bob Ross and discover the beauty of a secluded log home with only quiet pond and rustic.</desc>
+    <icon src="https://tvpnlogopus.samsungcloud.tv/platform/image/contents/vc/00/LINEAR/CA_USQT620324A_1151744873_0_20250412T232357378Z_1_imageprocessorclient-tvplus-linear-b76dd9bbb-q7qks.jpeg" />
     <rating>
-      <value>TV-14</value>
+      <value>TV-G</value>
     </rating>
   </programme>
- <programme channel="dc-CAAJ3400017AE" start="20261203160103 +0000" stop="20261203163009 +0000">
-    <title>World's Wildest City: Anchorage</title>
-    <sub-title>Arctic Refuge</sub-title>
-    <desc>Alaska is one of the last true wildernesses on earth. In Anchorage, the wildlife is closer than you think.</desc>
-    <icon src="https://tvpnlogopus.samsungcloud.tv/platform/image/contents/vc/00/LINEAR/CA_USQT620324A_2126031053_0_20251107T003836557Z_118_imageprocessorclient-tvplus-linear-76c46fff7-xncc6.jpeg" />
+ <programme channel="dc-CABC2300015UM" start="20261203223526 +0000" stop="20261203231031 +0000">
+    <title>Bob Ross</title>
+    <sub-title>By the Sea</sub-title>
+    <desc>Come visit the coast with Bob Ross and paint a glorious ocean-scape.</desc>
+    <icon src="https://tvpnlogopus.samsungcloud.tv/platform/image/contents/vc/00/LINEAR/CA_USQT620324A_1151744873_0_20250412T232357378Z_1_imageprocessorclient-tvplus-linear-b76dd9bbb-q7qks.jpeg" />
     <rating>
-      <value>TV-14</value>
+      <value>TV-G</value>
     </rating>
   </programme>
- <programme channel="dc-CAAJ3400017AE" start="20261203163009 +0000" stop="20261203170116 +0000">
-    <title>World's Wildest City: Anchorage</title>
-    <sub-title>Wild Rescue</sub-title>
-    <desc>As Anchorage grows larger, the area wildlife has many new challenges to overcome, some requiring human help.</desc>
-    <icon src="https://tvpnlogopus.samsungcloud.tv/platform/image/contents/vc/00/LINEAR/CA_USQT620324A_2126090821_0_20251107T003824860Z_83_imageprocessorclient-tvplus-linear-76c46fff7-xncc6.jpeg" />
+ <programme channel="dc-CABC2300015UM" start="20261203231031 +0000" stop="20261203234534 +0000">
+    <title>Bob Ross</title>
+    <sub-title>Indian Summer</sub-title>
+    <desc>Paint along with Bob Ross and discover what autumn beauty unfolds as those exotic orange and gold colors.</desc>
+    <icon src="https://tvpnlogopus.samsungcloud.tv/platform/image/contents/vc/00/LINEAR/CA_USQT620324A_1151744873_0_20250412T232357378Z_1_imageprocessorclient-tvplus-linear-b76dd9bbb-q7qks.jpeg" />
     <rating>
-      <value>TV-14</value>
+      <value>TV-G</value>
     </rating>
   </programme>
  <programme channel="dc-CAAJ3400017AE" start="20261203170116 +0000" stop="20261203180400 +0000">
@@ -3198,10 +3122,20 @@
       <value>TV-PG</value>
     </rating>
   </programme>
- <programme channel="dc-CA600001C3" start="20261203151433 +0000" stop="20261203161829 +0000">
-    <title>Above &amp; Beyond</title>
-    <desc>The only surviving member of the B-17 "Damn Yankee" escaped death and subsequently assisted the Resistance.</desc>
-    <icon src="https://tvpnlogopus.samsungcloud.tv/platform/image/contents/vc/00/LINEAR/CA_USQT620324A_539627179_0_20240319T135218126Z_28.png" />
+ <programme channel="dc-CAAJ3400017AE" start="20261203221430 +0000" stop="20261203231926 +0000">
+    <title>Wild Pyrenees</title>
+    <sub-title>Where is the Bear This Forest Ghost Hiding</sub-title>
+    <desc>Bears roam the dense spring forest, where they mate during their rut and find partners for companionship.</desc>
+    <icon src="https://tvpnlogopus.samsungcloud.tv/platform/image/contents/vc/00/LINEAR/CA_USQT620324A_2125991970_0_20251107T003836555Z_81_imageprocessorclient-tvplus-linear-76c46fff7-xncc6.jpeg" />
+    <rating>
+      <value>TV-PG</value>
+    </rating>
+  </programme>
+ <programme channel="dc-CAAJ3400017AE" start="20261203231926 +0000" stop="20261204002407 +0000">
+    <title>Wild Pyrenees</title>
+    <sub-title>The Pirate of the Mountains The Bearded Vulture</sub-title>
+    <desc>With wingspans over two meters (seven feet), these vultures soar. They feast on scarce prey as winter ends.</desc>
+    <icon src="https://tvpnlogopus.samsungcloud.tv/platform/image/contents/vc/00/LINEAR/CA_USQT620324A_2125943472_0_20251107T003836557Z_27_imageprocessorclient-tvplus-linear-76c46fff7-xncc6.jpeg" />
     <rating>
       <value>TV-PG</value>
     </rating>
@@ -3247,40 +3181,31 @@
       <value>TV-PG</value>
     </rating>
   </programme>
- <programme channel="dc-CABA3700003NA" start="20261203145952 +0000" stop="20261203153340 +0000">
-    <title>Morphle Classics</title>
-    <sub-title>An Epic Underwater Adventure!</sub-title>
-    <desc>No matter what the town needs, Mila and her magical pet, Morphle will work together to save the day.</desc>
-    <icon src="https://tvpnlogopus.samsungcloud.tv/platform/image/contents/vc/00/LINEAR/CA_USQT620324A_535680843_0_20231129T144735531Z_104.png" />
+ <programme channel="dc-CA600001C3" start="20261203212110 +0000" stop="20261203222048 +0000">
+    <title>Plane Resurrection</title>
+    <sub-title>P40</sub-title>
+    <desc>The team flies a P-40 Warhawk, a fighter that was obsolete before the Second World War commenced in Europe.</desc>
+    <icon src="https://tvpnlogopus.samsungcloud.tv/platform/image/contents/vc/00/LINEAR/CA_USQT620324A_539627113_1_20240319T135208928Z_55.jpeg" />
     <rating>
-      <value>TV-G</value>
+      <value>TV-PG</value>
     </rating>
   </programme>
- <programme channel="dc-CABA3700003NA" start="20261203153340 +0000" stop="20261203160107 +0000">
-    <title>Morphle Classics</title>
-    <sub-title>So Many Wacky &amp; Fun Adventures!</sub-title>
-    <desc>No matter what the town needs, Mila and her magical pet, Morphle will work together to save the day.</desc>
-    <icon src="https://tvpnlogopus.samsungcloud.tv/platform/image/contents/vc/00/LINEAR/CA_USQT620324A_535680843_0_20231129T144735531Z_104.png" />
+ <programme channel="dc-CA600001C3" start="20261203222048 +0000" stop="20261203231734 +0000">
+    <title>Plane Resurrection</title>
+    <sub-title>Mosquito</sub-title>
+    <desc>This was a wooden wonder that simply outran its foes, and took part in some of WWII's most daring missions.</desc>
+    <icon src="https://tvpnlogopus.samsungcloud.tv/platform/image/contents/vc/00/LINEAR/CA_USQT620324A_539627113_1_20240319T135208928Z_55.jpeg" />
     <rating>
-      <value>TV-G</value>
+      <value>TV-PG</value>
     </rating>
   </programme>
- <programme channel="dc-CABA3700003NA" start="20261203160107 +0000" stop="20261203163134 +0000">
-    <title>CoComelon</title>
-    <sub-title>JJ's Big Animal Adventure!</sub-title>
-    <desc>JJ's on a big animal adventure! He sings with the farm animals, meets a shark family &amp; roars with dinosaurs!</desc>
-    <icon src="https://tvpnlogopus.samsungcloud.tv/platform/image/contents/vc/00/LINEAR/CA_USQT620324A_536368305_0_20231219T123358679Z_45.jpeg" />
+ <programme channel="dc-CA600001C3" start="20261203231734 +0000" stop="20261204001142 +0000">
+    <title>Battle of Britain</title>
+    <sub-title>The Few</sub-title>
+    <desc>This episode examines the buildup to the Battle of Britain, studying the technological advances.</desc>
+    <icon src="https://tvpnlogopus.samsungcloud.tv/platform/image/contents/vc/00/LINEAR/CA_USQT620324A_540235384_0_20240405T064928596Z_49.jpeg" />
     <rating>
-      <value>TV-G</value>
-    </rating>
-  </programme>
- <programme channel="dc-CABA3700003NA" start="20261203163134 +0000" stop="20261203165922 +0000">
-    <title>CoComelon</title>
-    <sub-title>JJ Learns to Take Care of Himself!</sub-title>
-    <desc>JJ learns to take care of himself! He learns to brush his teeth, gets ready for school &amp; visits the dentist!</desc>
-    <icon src="https://tvpnlogopus.samsungcloud.tv/platform/image/contents/vc/00/LINEAR/CA_USQT620324A_536368305_0_20231219T123358679Z_45.jpeg" />
-    <rating>
-      <value>TV-G</value>
+      <value>TV-14</value>
     </rating>
   </programme>
  <programme channel="dc-CABA3700003NA" start="20261203165922 +0000" stop="20261203172625 +0000">
@@ -3364,12 +3289,49 @@
       <value>TV-G</value>
     </rating>
   </programme>
- <programme channel="dc-CA4700006LN" start="20261203150000 +0000" stop="20261203170000 +0000">
-    <title>Stingray Soft Hits</title>
-    <desc>Need a break? These relaxing, easy-listening pop songs from the ‘70s, ‘80s, and ‘90s set the mood to put your feet up and take a breather.</desc>
-    <icon src="https://tvpnlogopus.samsungcloud.tv/platform/image/contents/vc/00/LINEAR/CA_USQT620324A_1490463984_0_20250612T143933396Z_27_imageprocessorclient-tvplus-linear-95576dcd4-96l7t.png" />
+ <programme channel="dc-CABA3700003NA" start="20261203212604 +0000" stop="20261203215833 +0000">
+    <title>Oddbods</title>
+    <sub-title>Pranks, Snowmen and Santa's Sleigh!</sub-title>
+    <desc>Prank in the snow, borrow Santa's sleigh, and wish a snowman friend to life with the Oddbods!</desc>
+    <icon src="https://tvpnlogopus.samsungcloud.tv/platform/image/contents/vc/00/LINEAR/CA_USQT620324A_1286069161_0_20250507T082847651Z_34_imageprocessorclient-tvplus-linear-b76dd9bbb-wf66n.jpeg" />
     <rating>
-      <value>TV-PG</value>
+      <value>TV-G</value>
+    </rating>
+  </programme>
+ <programme channel="dc-CABA3700003NA" start="20261203215833 +0000" stop="20261203221904 +0000">
+    <title>Supa Strikas</title>
+    <sub-title>No El' in Team</sub-title>
+    <desc>Don't cheat the system! Shakes steals a new fitness program against Coach's orders and gets himself injured.</desc>
+    <icon src="https://tvpnlogopus.samsungcloud.tv/platform/image/contents/vc/00/LINEAR/CA_USQT620324A_2969481221_1_20260526T013501117Z_74_imageprocessorclient-tvplus-linear-75df688c49-ngx5x.png" />
+    <rating>
+      <value>TV-G</value>
+    </rating>
+  </programme>
+ <programme channel="dc-CABA3700003NA" start="20261203221904 +0000" stop="20261203224045 +0000">
+    <title>Supa Strikas</title>
+    <sub-title>Wolf In Coach's Clothing</sub-title>
+    <desc>Learn about teamwork! After his selfish play causes problems, El Matador learns an ancient game.</desc>
+    <icon src="https://tvpnlogopus.samsungcloud.tv/platform/image/contents/vc/00/LINEAR/CA_USQT620324A_2969481221_1_20260526T013501117Z_74_imageprocessorclient-tvplus-linear-75df688c49-ngx5x.png" />
+    <rating>
+      <value>TV-G</value>
+    </rating>
+  </programme>
+ <programme channel="dc-CABA3700003NA" start="20261203224045 +0000" stop="20261203230032 +0000">
+    <title>Supa Strikas</title>
+    <sub-title>Communication Blok</sub-title>
+    <desc>Beware of imposters! While Coach is on bed rest, Supa Strikas' enemies send in a saboteur to coach them badly.</desc>
+    <icon src="https://tvpnlogopus.samsungcloud.tv/platform/image/contents/vc/00/LINEAR/CA_USQT620324A_2969481221_1_20260526T013501117Z_74_imageprocessorclient-tvplus-linear-75df688c49-ngx5x.png" />
+    <rating>
+      <value>TV-G</value>
+    </rating>
+  </programme>
+ <programme channel="dc-CABA3700003NA" start="20261203230032 +0000" stop="20261203233251 +0000">
+    <title>Blippi</title>
+    <sub-title>Blippi's Sense-ational Journey</sub-title>
+    <desc>Blippi goes on a sense-ational journey, discovering his five senses &amp; learning how plants grow.</desc>
+    <icon src="https://tvpnlogopus.samsungcloud.tv/platform/image/contents/vc/00/LINEAR/CA_USQT620324A_1286095336_0_20250507T082847492Z_67_imageprocessorclient-tvplus-linear-b76dd9bbb-wf66n.jpeg" />
+    <rating>
+      <value>TV-G</value>
     </rating>
   </programme>
  <programme channel="dc-CA4700006LN" start="20261203170000 +0000" stop="20261203190000 +0000">
@@ -3396,12 +3358,12 @@
       <value>TV-PG</value>
     </rating>
   </programme>
- <programme channel="dc-CABD1200030YP" start="20261203150000 +0000" stop="20261203170000 +0000">
-    <title>Stingray Easy Listening</title>
-    <desc>Sit back and relax to this selection of instrumental music. It's the perfect mix for taking a break, taking a breather, and enjoying the moment.</desc>
-    <icon src="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/CABD1200030YP_20250618T231510_BRANDED.png" />
+ <programme channel="dc-CA4700006LN" start="20261203230000 +0000" stop="20261204010000 +0000">
+    <title>Stingray Soft Hits</title>
+    <desc>Need a break? These relaxing, easy-listening pop songs from the ‘70s, ‘80s, and ‘90s set the mood to put your feet up and take a breather.</desc>
+    <icon src="https://tvpnlogopus.samsungcloud.tv/platform/image/contents/vc/00/LINEAR/CA_USQT620324A_1490463984_0_20250612T143933396Z_27_imageprocessorclient-tvplus-linear-95576dcd4-96l7t.png" />
     <rating>
-      <value>TV-G</value>
+      <value>TV-PG</value>
     </rating>
   </programme>
  <programme channel="dc-CABD1200030YP" start="20261203170000 +0000" stop="20261203190000 +0000">
@@ -3428,12 +3390,12 @@
       <value>TV-G</value>
     </rating>
   </programme>
- <programme channel="dc-CABD1200036YT" start="20261203150000 +0000" stop="20261203170000 +0000">
-    <title>Stingray Classic Rock</title>
-    <desc>Relive the wonders of classic rock, the sound that revolutionized the world of music from the ‘60s to the ‘80s. Listen to the genre's biggest legends.</desc>
-    <icon src="https://tvpnlogopus.samsungcloud.tv/platform/image/contents/vc/00/LINEAR/CA_USQT620324A_1490548955_0_20250612T143939237Z_92_imageprocessorclient-tvplus-linear-95576dcd4-96l7t.png" />
+ <programme channel="dc-CABD1200030YP" start="20261203230000 +0000" stop="20261204010000 +0000">
+    <title>Stingray Easy Listening</title>
+    <desc>Sit back and relax to this selection of instrumental music. It's the perfect mix for taking a break, taking a breather, and enjoying the moment.</desc>
+    <icon src="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/CABD1200030YP_20250618T231510_BRANDED.png" />
     <rating>
-      <value>TV-PG</value>
+      <value>TV-G</value>
     </rating>
   </programme>
  <programme channel="dc-CABD1200036YT" start="20261203170000 +0000" stop="20261203190000 +0000">
@@ -3460,12 +3422,12 @@
       <value>TV-PG</value>
     </rating>
   </programme>
- <programme channel="dc-CA47000031R" start="20261203150000 +0000" stop="20261203170000 +0000">
-    <title>Stingray Country Greats</title>
-    <desc>Before today's Hot Country and the New Country trends of the ‘90s was Classic Country from the early-‘50s up to the mid-‘80s. Listen to the legends of Nashville's Grand Ole Opry such as Waylon, Willie, Johnny, Loretta, George, Merle, Marty, Buck, Dolly, Tammy, Conway, and Emmylou.</desc>
-    <icon src="https://tvpnlogopus.samsungcloud.tv/platform/image/contents/vc/00/LINEAR/CA_USQT620324A_1490435970_0_20250612T143939274Z_103_imageprocessorclient-tvplus-linear-95576dcd4-96l7t.png" />
+ <programme channel="dc-CABD1200036YT" start="20261203230000 +0000" stop="20261204010000 +0000">
+    <title>Stingray Classic Rock</title>
+    <desc>Relive the wonders of classic rock, the sound that revolutionized the world of music from the ‘60s to the ‘80s. Listen to the genre's biggest legends.</desc>
+    <icon src="https://tvpnlogopus.samsungcloud.tv/platform/image/contents/vc/00/LINEAR/CA_USQT620324A_1490548955_0_20250612T143939237Z_92_imageprocessorclient-tvplus-linear-95576dcd4-96l7t.png" />
     <rating>
-      <value>TV-G</value>
+      <value>TV-PG</value>
     </rating>
   </programme>
  <programme channel="dc-CA47000031R" start="20261203170000 +0000" stop="20261203190000 +0000">
@@ -3492,20 +3454,12 @@
       <value>TV-G</value>
     </rating>
   </programme>
- <programme channel="dc-CAAJ3400003T7" start="20261203145953 +0000" stop="20261203155948 +0000">
-    <title>Tiga Warna Beach: Indonesia</title>
-    <desc>Explore the many faces of a breathtaking Indonesian beach, from calm shallow pools to its stunning coast.</desc>
-    <icon src="https://tvpnlogopus.samsungcloud.tv/platform/image/contents/vc/00/LINEAR/CA_USQT620324A_2530364078_0_20260211T145835847Z_98_imageprocessorclient-tvplus-linear-584c967455-nsd9m.jpeg" />
+ <programme channel="dc-CA47000031R" start="20261203230000 +0000" stop="20261204010000 +0000">
+    <title>Stingray Country Greats</title>
+    <desc>Before today's Hot Country and the New Country trends of the ‘90s was Classic Country from the early-‘50s up to the mid-‘80s. Listen to the legends of Nashville's Grand Ole Opry such as Waylon, Willie, Johnny, Loretta, George, Merle, Marty, Buck, Dolly, Tammy, Conway, and Emmylou.</desc>
+    <icon src="https://tvpnlogopus.samsungcloud.tv/platform/image/contents/vc/00/LINEAR/CA_USQT620324A_1490435970_0_20250612T143939274Z_103_imageprocessorclient-tvplus-linear-95576dcd4-96l7t.png" />
     <rating>
-      <value>NA</value>
-    </rating>
-  </programme>
- <programme channel="dc-CAAJ3400003T7" start="20261203155948 +0000" stop="20261203165944 +0000">
-    <title>Tumalog Falls: Philippines (Music)</title>
-    <desc>Start your journey marveling at the cascading turquoise waters of Tumalog Falls, nestled amidst the lush forest and tropical foliage, and stay captivatingly thrilled by Aguinid Falls' multi-tiered rapids and unique rock formations.</desc>
-    <icon src="https://tvpnlogopus.samsungcloud.tv/platform/image/contents/vc/00/LINEAR/CA_USQT620324A_693481417_0_20250114T142124984Z_81_imageprocessorclient-tvplus-linear-5dc4fd45f6-86bnr.jpeg" />
-    <rating>
-      <value>NA</value>
+      <value>TV-G</value>
     </rating>
   </programme>
  <programme channel="dc-CAAJ3400003T7" start="20261203165944 +0000" stop="20261203175940 +0000">
@@ -3549,30 +3503,22 @@
       <value>NA</value>
     </rating>
   </programme>
- <programme start="20261203153020 +0000" stop="20261203160016 +0000" channel="dc-us-cinedigm_entertainment_corp_lonestar_1">
-<title>The Last of the Mohicans</title>
-<desc>Hawkeye and Chingachcook go undercover as managers of a trading post. Hawkeye: John Hart. Chingachcook: Lon Chaney Jr. This syndicated series was filmed in Toronto, and was the final project of prolific Hollywood director Sam Newfeild. Based on characters created by James Fenimore Cooper. Episode originally aired in 1957.</desc>
-<rating><value>TV-G</value></rating>
-<icon src="http://img.platform.wurl.dev/channel/1846/lg/f3a4fb/LG-768x432_v1.png" />
-</programme>
- <programme start="20261203160016 +0000" stop="20261203163022 +0000" channel="dc-us-cinedigm_entertainment_corp_lonestar_1">
-<title>The Last of the Mohicans</title>
-<desc>A trader ignites a war between the Hurons and the settlers. Hawkeye: John Hart. Chingachcook: Lon Chaney Jr. This syndicated series was filmed in Toronto, and was the final project of prolific Hollywood director Sam Newfeild. Based on characters created by James Fenimore Cooper. Episode originally aired in 1957.</desc>
-<rating><value>TV-G</value></rating>
-<icon src="http://img.platform.wurl.dev/channel/1846/lg/f3a4fb/LG-768x432_v1.png" />
-</programme>
- <programme start="20261203163022 +0000" stop="20261203170020 +0000" channel="dc-us-cinedigm_entertainment_corp_lonestar_1">
-<title>The Last of the Mohicans</title>
-<desc>After a long winter, the Tuscarora tribe struggles for survival. Hawkeye and Chingachcook set out to help.Hawkeye: John Hart. Chingacchook: Lon Chaney Jr. This syndicated series was filmed in Toronto, and was the final project of prolific Hollywood director Sam Newfeild. Based on characters created by James Fenimore Cooper. Episode originally aired in 1957.</desc>
-<rating><value>TV-G</value></rating>
-<icon src="http://img.platform.wurl.dev/channel/1846/lg/f3a4fb/LG-768x432_v1.png" />
-</programme>
- <programme start="20261203170020 +0000" stop="20261203173017 +0000" channel="dc-us-cinedigm_entertainment_corp_lonestar_1">
-<title>The Last of the Mohicans</title>
-<desc>Tribesmen war over the daughter of a Mingo Chief. Hawkeye: John Hart. Chingachcook: Lon Chaney Jr. This syndicated series was filmed in Toronto, and was the final project of prolific Hollywood director Sam Newfeild. Based on characters created by James Fenimore Cooper. Episode originally aired in 1957.</desc>
-<rating><value>TV-G</value></rating>
-<icon src="http://img.platform.wurl.dev/channel/1846/lg/f3a4fb/LG-768x432_v1.png" />
-</programme>
+ <programme channel="dc-CAAJ3400003T7" start="20261203215923 +0000" stop="20261203225919 +0000">
+    <title>A Day on the Napali Coast 2</title>
+    <desc>A 5 hour long ambient nature film featuring the spectacular sights and sounds of the legendary 11-mile long Kalalau Trail. Featuring hundreds of breathtaking yet tranquil scenes with stereo audio, this video begins on Kalalau Beach at sunrise and progresses along the trail over the course of nearly a full day. Viewers will enjoy a countless array of views that overlook the vast blue ocean, where an abundance of wildlife and nature appear in their pristine and healing majesty.</desc>
+    <icon src="https://tvpnlogopus.samsungcloud.tv/platform/image/contents/vc/00/LINEAR/CA_USQT620324A_2304364540_0_20251219T143151190Z_1_imageprocessorclient-tvplus-linear-584c967455-bwzbt.jpeg" />
+    <rating>
+      <value>NA</value>
+    </rating>
+  </programme>
+ <programme channel="dc-CAAJ3400003T7" start="20261203225919 +0000" stop="20261203235915 +0000">
+    <title>Beyond Blue Relaxation</title>
+    <desc>Filmed on the exotic tropical island of Isla Mujeres, Mexico (just west of Cancun), "Beyond Blue" transports viewers to the breathtaking azure blue vistas found at the Garafon Natural Reef Park for one full hour of pure bliss.</desc>
+    <icon src="https://tvpnlogopus.samsungcloud.tv/platform/image/contents/vc/00/LINEAR/CA_USQT620324A_3236697406_0_20260724T162933471Z_129_imageprocessorclient-tvplus-linear-9468c5484-2jstv.jpeg" />
+    <rating>
+      <value>CAN_ENG_G</value>
+    </rating>
+  </programme>
  <programme start="20261203173017 +0000" stop="20261203180019 +0000" channel="dc-us-cinedigm_entertainment_corp_lonestar_1">
 <title>The Last of the Mohicans</title>
 <desc>Winter essentials are stolen on their way to a village. Hawkeye: John Hart. Chingachcook: Lon Chaney Jr. This syndicated series was filmed in Toronto, and was the final project of prolific Hollywood director Sam Newfeild. Based on characters created by James Fenimore Cooper. Episode originally aired in 1957.</desc>
@@ -3603,11 +3549,41 @@
 <rating><value>TV-PG</value></rating>
 <icon src="http://img.platform.wurl.dev/channel/1846/lg/f3a4fb/LG-768x432_v1.png" />
 </programme>
- <programme start="20261203140000 +0000" stop="20261203160000 +0000" channel="dc-us-tripleb_billiardtv_1">
-<title>Billiard TV</title>
-<desc>Billiard TV is your go-to network for everything billiards. Watch your favorite players from all over the world compete on the biggest billiards stage!</desc>
-<rating><value>TV-G</value></rating>
-<icon src="http://img.platform.wurl.dev/channel/1288/lg/0bc2e9/LG-768x432_v1.png" />
+ <programme start="20261203230022 +0000" stop="20261204012350 +0000" channel="dc-us-cinedigm_entertainment_corp_lonestar_1">
+<title>McLintock</title>
+<desc>He likes his whiskey hard... His women soft... And his west all to himself! Inspired by Shakespeares The Taming of the Shrew (1594), John Wayne (The Searchers, Stagecoach), Maureen OHara (Miracle on 34th Street, The Parent Trap), and Patrick Wayne (The Searchers, The Alamo) star in this western comedy directed by Andrew V. McLaglen (Gunsmoke, The Wild Geese). George Washington McLintock (John Wayne) is the wealthiest man in his territory who utilizes his power and influence to maintain order between farmers, ranchers, Indians, corrupt government officials, and his own family! McLintock is McNificent!</desc>
+<rating><value>TV-PG</value></rating>
+<icon src="http://img.platform.wurl.dev/channel/1846/lg/f3a4fb/LG-768x432_v1.png" />
+</programme>
+ <programme start="20261203170000 +0000" stop="20261203190000 +0000" channel="dc-us-world_poker_tour_wpt_1">
+<title>Professional Poker Tour</title>
+<desc>Professional Poker Tour</desc>
+<rating><value>TV-PG</value></rating>
+<icon src="http://img.platform.wurl.dev/channel/2131/lg/12ce40/LG-768x432_v1.png" />
+</programme>
+ <programme start="20261203190000 +0000" stop="20261203210000 +0000" channel="dc-us-world_poker_tour_wpt_1">
+<title>World Poker Tour</title>
+<desc>Top poker players vie for big prize pools in casino events around the world leading up to the Battle of Champions.</desc>
+<rating><value>TV-PG</value></rating>
+<icon src="http://img.platform.wurl.dev/channel/2131/lg/12ce40/LG-768x432_v1.png" />
+</programme>
+ <programme start="20261203210000 +0000" stop="20261203230000 +0000" channel="dc-us-world_poker_tour_wpt_1">
+<title>World Poker Tour</title>
+<desc>The World Poker Tour travels across the globe to crown new champions.</desc>
+<rating><value>TV-14</value></rating>
+<icon src="http://img.platform.wurl.dev/channel/2131/lg/12ce40/LG-768x432_v1.png" />
+</programme>
+ <programme start="20261203230000 +0000" stop="20261204010000 +0000" channel="dc-us-world_poker_tour_wpt_1">
+<title>World Poker Tour</title>
+<desc>Six women play poker for a guaranteed seat in the $25,000 World Poker Tour Championship event.</desc>
+<rating><value>TV-PG</value></rating>
+<icon src="http://img.platform.wurl.dev/channel/2131/lg/12ce40/LG-768x432_v1.png" />
+</programme>
+ <programme start="20261204010000 +0000" stop="20261204020000 +0000" channel="dc-us-world_poker_tour_wpt_1">
+<title>World Poker Tour</title>
+<desc>"WPT" hits Hollywood, Fla. To host the Seminole Hard Rock Poker Showdown; this tournament drew a field of 2,482 entrants, marking the largest field of any WPT event.</desc>
+<rating><value>TV-14</value></rating>
+<icon src="http://img.platform.wurl.dev/channel/2131/lg/12ce40/LG-768x432_v1.png" />
 </programme>
  <programme start="20261203160000 +0000" stop="20261203180000 +0000" channel="dc-us-tripleb_billiardtv_1">
 <title>Billiard TV</title>
@@ -3633,59 +3609,11 @@
 <rating><value>TV-G</value></rating>
 <icon src="http://img.platform.wurl.dev/channel/1288/lg/0bc2e9/LG-768x432_v1.png" />
 </programme>
- <programme start="20261203135641 +0000" stop="20261203160751 +0000" channel="dc-formula1tv_frla1_US">
-<title>2026 Las Vegas GP - Practice 2</title>
-<desc>Practice 2</desc>
-<rating><value>TV-14</value></rating>
-<icon src="https://d3bd0tgyk368z1.cloudfront.net/resized_images/FRLA1/resized_db6dfcb72c4a500191f91d1807d11345fafc18e607b40ee6e4b3b5b1080d9114_1000010434landscapewebjpg_768_432.jpeg" />
-</programme>
- <programme start="20261203160751 +0000" stop="20261203174122 +0000" channel="dc-formula1tv_frla1_US">
-<title>2026 Las Vegas GP - Practice 3</title>
-<desc>Practice 3</desc>
-<rating><value>TV-14</value></rating>
-<icon src="https://d3bd0tgyk368z1.cloudfront.net/resized_images/FRLA1/resized_74d7f01b27e27f41fcfb3359fb6f1bcf854283243512c751f86d23a2fe7f560d_1000010436landscapewebjpg_768_432.jpeg" />
-</programme>
- <programme start="20261203174122 +0000" stop="20261203182122 +0000" channel="dc-formula1tv_frla1_US">
-<title>Pre-Qualifying Show - Las Vegas</title>
-<desc>The F1 Live team look ahead to Qualifying</desc>
-<rating><value>TV-14</value></rating>
-<icon src="https://d3bd0tgyk368z1.cloudfront.net/resized_images/FRLA1/resized_f45e6449de686cbf9f3febe76fb836402feda084e1d99e512d8d9f09cc32ffb0_1000010437landscapewebjpg_768_432.jpeg" />
-</programme>
- <programme start="20261203182122 +0000" stop="20261203200907 +0000" channel="dc-formula1tv_frla1_US">
-<title>2026 Las Vegas GP - Qualifying</title>
-<desc>Qualifying</desc>
-<rating><value>TV-14</value></rating>
-<icon src="https://d3bd0tgyk368z1.cloudfront.net/resized_images/FRLA1/resized_fad2ceef09d8df9031eb988d29f6aff6db0e172865beea9c3a9c4849ac61ab99_1000010439landscapewebjpg_768_432.jpeg" />
-</programme>
- <programme start="20261203200907 +0000" stop="20261203205602 +0000" channel="dc-formula1tv_frla1_US">
-<title>Post-Qualifying Show - Las Vegas</title>
-<desc>Qualifying reaction and analysis from the F1 Live team.</desc>
-<rating><value>TV-14</value></rating>
-<icon src="https://d3bd0tgyk368z1.cloudfront.net/resized_images/FRLA1/resized_bec91cff749a86a7e20f4daf6fe17c59bf10ccf32cb70db457b674578a8c387b_1000010438landscapewebjpg_768_432.jpeg" />
-</programme>
- <programme start="20261203205602 +0000" stop="20261203221709 +0000" channel="dc-formula1tv_frla1_US">
-<title>Pre-Race Show - Las Vegas</title>
-<desc>F1 Live brings you all the build-up to the Grand Prix</desc>
-<rating><value>TV-14</value></rating>
-<icon src="https://d3bd0tgyk368z1.cloudfront.net/resized_images/FRLA1/resized_f2ee193c8c8007bfc0a618cd85cca4250fe94ce5faea306b2a51d63595a8e803_1000010440landscapewebjpg_768_432.jpeg" />
-</programme>
- <programme start="20261203221709 +0000" stop="20261204011021 +0000" channel="dc-formula1tv_frla1_US">
-<title>2026 Las Vegas Grand Prix</title>
-<desc>Race</desc>
-<rating><value>TV-14</value></rating>
-<icon src="https://d3bd0tgyk368z1.cloudfront.net/resized_images/FRLA1/resized_ded0c0c1fd38bb7daad0cf01db0ceb2bf1dce0e83c4aa05b14f901e311f6eee3_1000010442landscapewebjpg_768_432.jpeg" />
-</programme>
- <programme start="20261203153913 +0000" stop="20261203165844 +0000" channel="dc-johnnycarson_jhcrn_US">
-<title>The Johnny Carson Show</title>
-<desc>Fellow talk show host and chart-topping vocalist Dinah Shore sings 2 of her hits.</desc>
-<rating><value>TV-PG</value></rating>
-<icon src="https://d3bd0tgyk368z1.cloudfront.net/resized_images/JHCRN/resized_982664874624ce70356bbb47e5c858e833b45d5b7c087f6d40bf579b8cc53592_thejohnnycarsonshowhollywoodiconsofthe50s1920x1080jpg_768_432.jpeg" />
-</programme>
- <programme start="20261203165844 +0000" stop="20261203175731 +0000" channel="dc-johnnycarson_jhcrn_US">
-<title>The Johnny Carson Show</title>
-<desc>Jimmy Stewart reads a poem about his beloved dog. Then Jim Fowler introduces Johnny to a 220-pound python.</desc>
-<rating><value>TV-PG</value></rating>
-<icon src="https://d3bd0tgyk368z1.cloudfront.net/resized_images/JHCRN/resized_982664874624ce70356bbb47e5c858e833b45d5b7c087f6d40bf579b8cc53592_thejohnnycarsonshowhollywoodiconsofthe50s1920x1080jpg_768_432.jpeg" />
+ <programme start="20261204000000 +0000" stop="20261204020000 +0000" channel="dc-us-tripleb_billiardtv_1">
+<title>Billiard TV</title>
+<desc>Billiard TV is your go-to network for everything billiards. Watch your favorite players from all over the world compete on the biggest billiards stage!</desc>
+<rating><value>TV-G</value></rating>
+<icon src="http://img.platform.wurl.dev/channel/1288/lg/0bc2e9/LG-768x432_v1.png" />
 </programme>
  <programme start="20261203175731 +0000" stop="20261203185556 +0000" channel="dc-johnnycarson_jhcrn_US">
 <title>The Johnny Carson Show</title>
@@ -3717,23 +3645,17 @@
 <rating><value>TV-PG</value></rating>
 <icon src="https://d3bd0tgyk368z1.cloudfront.net/resized_images/JHCRN/resized_8de116973be21dbc0b613e39531631a26b49300ceb0f0e2fd14b4e003c6046f8_thejohnnycarsonshowcomiclegendsofthe80s1920x1080jpg_768_432.jpeg" />
 </programme>
- <programme start="20261203151753 +0000" stop="20261203160916 +0000" channel="dc-us-aenetworks_modernmarvels_1">
-<title>Modern Marvels</title>
-<desc>After water, tea is the second most popular drink in the world.</desc>
+ <programme start="20261203232757 +0000" stop="20261204002702 +0000" channel="dc-johnnycarson_jhcrn_US">
+<title>The Johnny Carson Show</title>
+<desc>Father Guido Sarducci stops by the set to talk about his pet dog and starting his own church.</desc>
 <rating><value>TV-PG</value></rating>
-<icon src="http://img.platform.wurl.dev/episodemeta/16435818/lg/75e592/lg_episode_thumbnail768x432_v1.jpeg" />
+<icon src="https://d3bd0tgyk368z1.cloudfront.net/resized_images/JHCRN/resized_8de116973be21dbc0b613e39531631a26b49300ceb0f0e2fd14b4e003c6046f8_thejohnnycarsonshowcomiclegendsofthe80s1920x1080jpg_768_432.jpeg" />
 </programme>
- <programme start="20261203160916 +0000" stop="20261203170000 +0000" channel="dc-us-aenetworks_modernmarvels_1">
-<title>Modern Marvels</title>
-<desc>Food Trucks go big, becoming gourmet specialists and mega trucks.</desc>
+ <programme start="20261204002702 +0000" stop="20261204012613 +0000" channel="dc-johnnycarson_jhcrn_US">
+<title>The Johnny Carson Show</title>
+<desc>The legendary Jimmy Stewart reads a poem, and animal trainer Jim Fowler brings a 220-pound Python on stage.</desc>
 <rating><value>TV-PG</value></rating>
-<icon src="http://img.platform.wurl.dev/episodemeta/69135539/lg/2bd484/lg_episode_thumbnail768x432_v1.jpeg" />
-</programme>
- <programme start="20261203170000 +0000" stop="20261203174953 +0000" channel="dc-us-aenetworks_modernmarvels_1">
-<title>Modern Marvels</title>
-<desc>From LAPD's sharp shooters to Army snipers, discover what it means.</desc>
-<rating><value>TV-PG</value></rating>
-<icon src="http://img.platform.wurl.dev/episodemeta/68698878/lg/144144/lg_episode_thumbnail768x432_v1.jpeg" />
+<icon src="https://d3bd0tgyk368z1.cloudfront.net/resized_images/JHCRN/resized_7ffa8f5235b956bebb2043c8b208e2a06f216cd7a96d573c26ba7318a946e390_thejohnnycarsonshowanimalantics1920x1080jpg_768_432.jpeg" />
 </programme>
  <programme start="20261203174953 +0000" stop="20261203183941 +0000" channel="dc-us-aenetworks_modernmarvels_1">
 <title>Modern Marvels</title>
@@ -3770,6 +3692,18 @@
 <desc>The men and women aboard a modern submarine hear the command to dive.</desc>
 <rating><value>TV-PG</value></rating>
 <icon src="http://img.platform.wurl.dev/episodemeta/67361336/lg/5b22ab/lg_episode_thumbnail768x432_v1.jpeg" />
+</programme>
+ <programme start="20261203234934 +0000" stop="20261204004043 +0000" channel="dc-us-aenetworks_modernmarvels_1">
+<title>Modern Marvels</title>
+<desc>Take a look at the technology of cold. Think your home freezer is "cool"?</desc>
+<rating><value>TV-PG</value></rating>
+<icon src="http://img.platform.wurl.dev/episodemeta/58342764/lg/26950a/lg_episode_thumbnail768x432_v1.jpeg" />
+</programme>
+ <programme start="20261204004043 +0000" stop="20261204013339 +0000" channel="dc-us-aenetworks_modernmarvels_1">
+<title>Modern Marvels</title>
+<desc>Strap on a parachute and soar through the saga of jet propulsion.</desc>
+<rating><value>TV-PG</value></rating>
+<icon src="http://img.platform.wurl.dev/episodemeta/15698860/lg/5fc779/lg_episode_thumbnail768x432_v1.jpeg" />
 </programme>
  <programme channel="dc-555130" start="20261202210000 +0000" stop="20261202220000 +0000"><title>Today's Top Stories</title><desc>What's happening across Canada and around the world.</desc></programme>
  <programme channel="dc-555130" start="20261202220000 +0000" stop="20261202230000 +0000"><title>Today's Top Stories</title><desc>What's happening across Canada and around the world.</desc></programme>
